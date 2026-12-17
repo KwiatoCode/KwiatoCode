@@ -1,0 +1,35 @@
+ .dashboard-heading { display:flex; align-items:center; justify-content:space-between; gap:18px; margin-bottom:26px; }
+.dashboard-heading .page-title { font-size:clamp(27px,2.5vw,36px); }
+.dashboard-heading > .badge { flex-shrink:0; font-size:9px; letter-spacing:.06em; }
+.studio-hero { display:grid; grid-template-columns:1.25fr 1fr; min-height:330px; background:#eaf1e9; border:1px solid #d7e3d7; border-radius:22px; overflow:hidden; position:relative; }
+.studio-copy { padding:40px; position:relative; z-index:1; }
+.hero-label { display:inline-flex; align-items:center; gap:7px; font-size:9px; font-weight:750; letter-spacing:.12em; color:var(--blue); }
+.studio-copy h2 { font-size:clamp(29px,2.8vw,42px); letter-spacing:-.045em; margin:18px 0; line-height:1.14; font-weight:650; }
+.studio-copy h2 em { font-family:Georgia,serif; font-weight:400; color:#246c56; }
+.studio-copy > p { max-width:480px; color:#566d63; font-size:13px; line-height:1.8; }
+.hero-actions { display:flex; flex-wrap:wrap; align-items:center; gap:18px; margin-top:27px; }
+.hero-art { position:relative; min-height:310px; display:flex; align-items:center; justify-content:center; padding:30px; isolation:isolate; }
+.art-orbit { position:absolute; width:330px; height:330px; border:1px solid #b5cdb966; border-radius:50%; z-index:-1; }
+.orbit-one { right:-75px; top:-50px; }.orbit-two { left:-20px; bottom:-95px; width:390px; height:390px; }
+.math-sheet { width:270px; padding:24px; border:1px solid #dce7dc; border-radius:9px; background:#fffef9; transform:rotate(7deg); box-shadow:0 14px 32px #335b3a17; }
+.sheet-kicker { display:block; font-size:7px; letter-spacing:.13em; color:#758478; margin-bottom:17px; }
+.math-sheet > strong { font-size:20px; font-weight:550; line-height:1.35; letter-spacing:-.03em; display:block; }
+.sheet-formula { font-family:Georgia,serif; display:block; margin-top:17px; font-size:18px; color:#2f6350; }
+.sheet-chart { margin:12px 0 7px; border-radius:6px; background:repeating-linear-gradient(0deg,transparent,transparent 19px,#e5ece6 20px),repeating-linear-gradient(90deg,transparent,transparent 19px,#e5ece6 20px); }
+.sheet-chart svg { display:block; width:100%; }
+.sheet-line { display:block; height:5px; border-radius:3px; background:#e6ece4; width:85%; margin-top:7px; }.sheet-line.short { width:55%; }
+.math-sticker { position:absolute; right:22px; bottom:30px; border:4px solid #f5f2e6; border-radius:16px; padding:10px 20px; transform:rotate(-10deg); font:italic 28px Georgia,serif; background:#efd98c; color:#5d4c16; box-shadow:0 5px 12px #3e462317; }
+.section-heading { display:flex; align-items:center; justify-content:space-between; gap:12px; margin:29px 0 18px; }
+.section-heading h2 { font-size:20px; letter-spacing:-.035em; }
+.module-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+.module-card { display:flex; flex-direction:column; padding:25px; transition:border-color .15s,transform .15s; }
+.module-card:hover { border-color:#96b8a6; transform:translateY(-2px); }
+.module-card-top { display:flex; align-items:center; justify-content:space-between; margin-bottom:22px; }.module-number { color:#99aaa3; font-size:12px; }
+.module-card .card-eyebrow { margin:0 0 7px; color:var(--blue); font-size:10px; font-weight:650; }
+.module-card h3 { font-size:19px; letter-spacing:-.035em; }
+.module-card p { margin:12px 0 24px; color:var(--muted); font-size:12px; line-height:1.8; }
+.card-link { display:flex; align-items:center; justify-content:space-between; font-size:12px; font-weight:650; color:var(--blue); margin-top:auto; padding-top:16px; border-top:1px solid var(--line); }
+.workflow-note { display:flex; align-items:center; gap:17px; padding:22px; margin-top:26px; border:1px dashed #cad8cf; border-radius:14px; }.workflow-note .small-icon { flex-shrink:0; }.workflow-note strong { font-size:13px; }.workflow-note p { font-size:12px; color:var(--muted); margin-top:3px; }
+.quiet-note { display:flex; align-items:flex-start; gap:8px; margin-top:16px; font-size:12px; color:var(--muted); }
+@media(max-width:1200px) { .studio-copy { padding:30px; } .math-sheet { width:225px; } .hero-art { padding:20px; } .dashboard-heading > .badge { display:none; } }
+@media(max-width:700px) { .studio-hero { grid-template-columns:1fr; } .hero-art { display:none; } .studio-copy { padding:28px 23px; } .module-grid { grid-template-columns:1fr; } .module-card { padding:23px; } .section-heading { align-items:flex-start; } .workflow-note { align-items:flex-start; padding:18px; } }

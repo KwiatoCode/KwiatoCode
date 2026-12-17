@@ -1,0 +1,235 @@
+{
+  "$defs": {
+    "ExamSpec": {
+      "additionalProperties": false,
+      "properties": {
+        "difficulty": {
+          "enum": [
+            "P0",
+            "P1"
+          ],
+          "title": "Difficulty",
+          "type": "string"
+        },
+        "kind": {
+          "const": "EXAM",
+          "title": "Kind",
+          "type": "string"
+        },
+        "parameters": {
+          "additionalProperties": {
+            "maximum": 1000000000,
+            "minimum": -1000000000,
+            "type": "integer"
+          },
+          "maxProperties": 20,
+          "minProperties": 1,
+          "title": "Parameters",
+          "type": "object"
+        },
+        "seed": {
+          "maximum": 999999999,
+          "minimum": 0,
+          "title": "Seed",
+          "type": "integer"
+        },
+        "skill": {
+          "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+          "title": "Skill",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "skill",
+        "seed",
+        "difficulty",
+        "parameters"
+      ],
+      "title": "ExamSpec",
+      "type": "object"
+    },
+    "ScoringCriterion": {
+      "additionalProperties": false,
+      "properties": {
+        "criterion": {
+          "maxLength": 250,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Criterion",
+          "type": "string"
+        },
+        "points": {
+          "maximum": 2,
+          "minimum": 1,
+          "title": "Points",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "criterion",
+        "points"
+      ],
+      "title": "ScoringCriterion",
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "answer": {
+      "maxLength": 300,
+      "minLength": 1,
+      "title": "Answer",
+      "type": "string"
+    },
+    "answer_type": {
+      "enum": [
+        "CHOICE",
+        "TRUE_FALSE",
+        "OPEN"
+      ],
+      "title": "Answer Type",
+      "type": "string"
+    },
+    "assumptions": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 0,
+      "title": "Assumptions",
+      "type": "array"
+    },
+    "difficulty": {
+      "enum": [
+        "P0",
+        "P1"
+      ],
+      "title": "Difficulty",
+      "type": "string"
+    },
+    "estimated_minutes": {
+      "maximum": 12,
+      "minimum": 1,
+      "title": "Estimated Minutes",
+      "type": "integer"
+    },
+    "id": {
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-5[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$",
+      "title": "Id",
+      "type": "string"
+    },
+    "number": {
+      "maximum": 30,
+      "minimum": 1,
+      "title": "Number",
+      "type": "integer"
+    },
+    "points": {
+      "maximum": 4,
+      "minimum": 1,
+      "title": "Points",
+      "type": "integer"
+    },
+    "review_reason": {
+      "const": "NOT_YET_VALIDATED",
+      "title": "Review Reason",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "question-v3",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "scoring_rubric": {
+      "items": {
+        "$ref": "#/$defs/ScoringCriterion"
+      },
+      "maxItems": 4,
+      "minItems": 1,
+      "title": "Scoring Rubric",
+      "type": "array"
+    },
+    "skill_ids": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 1,
+      "minItems": 1,
+      "title": "Skill Ids",
+      "type": "array"
+    },
+    "solution_steps": {
+      "items": {
+        "maxLength": 1500,
+        "minLength": 1,
+        "pattern": "\\S",
+        "type": "string"
+      },
+      "maxItems": 5,
+      "minItems": 1,
+      "title": "Solution Steps",
+      "type": "array"
+    },
+    "source_kind": {
+      "const": "ORIGINAL",
+      "title": "Source Kind",
+      "type": "string"
+    },
+    "source_refs": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 0,
+      "title": "Source Refs",
+      "type": "array"
+    },
+    "statement": {
+      "maxLength": 1800,
+      "minLength": 1,
+      "title": "Statement",
+      "type": "string"
+    },
+    "template_version": {
+      "const": "exam-v1",
+      "title": "Template Version",
+      "type": "string"
+    },
+    "validator_status": {
+      "const": "REQUIRES_REVIEW",
+      "title": "Validator Status",
+      "type": "string"
+    },
+    "validator_version": {
+      "title": "Validator Version",
+      "type": "null"
+    },
+    "verification_spec": {
+      "$ref": "#/$defs/ExamSpec"
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "number",
+    "difficulty",
+    "skill_ids",
+    "answer_type",
+    "statement",
+    "answer",
+    "solution_steps",
+    "points",
+    "scoring_rubric",
+    "estimated_minutes",
+    "assumptions",
+    "verification_spec",
+    "source_kind",
+    "source_refs",
+    "template_version",
+    "validator_status",
+    "validator_version",
+    "review_reason"
+  ],
+  "title": "ExamQuestion",
+  "type": "object"
+}

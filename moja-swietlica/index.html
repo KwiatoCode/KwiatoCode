@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moja świetlica · Demo</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f7;color:#112f40;font:16px/1.5 system-ui,sans-serif}
+main{max-width:760px;margin:5vh auto;padding:20px}header{background:#123749;color:white;border-radius:20px;padding:24px}
+h1,h2,p{margin:0 0 8px}small{font-size:13px;font-weight:650;letter-spacing:.04em}
+header small{color:#8ce5cf}h1{font-size:clamp(24px,6vw,36px)}h2{font-size:18px;margin-top:24px}
+section{margin-top:14px;background:white;border-radius:16px;padding:0 16px}
+article{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 0}
+article+article{border-top:1px solid #e1eaec}
+button{border:0;border-radius:10px;font:inherit;font-weight:650;cursor:pointer;background:#09685c;color:white;padding:11px 16px}
+button.out{background:#fbeada;color:#86441b}button.light{background:#e2ebef;color:#143746}
+nav{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}article span{display:block;color:#426070;font-size:14px}
+ol{font-variant-numeric:tabular-nums;padding-left:22px}li{margin:4px 0}
+@media print{button,nav{display:none}header,header small{color:black}body{background:white}}
+</style>
+<main><header><small>WERSJA DEMONSTRACYJNA · DANE FIKCYJNE</small><h1>Moja świetlica</h1>
+<p id="summary" aria-live="polite"></p></header>
+<h2>Lista uczniów</h2><p>Każda zmiana przesuwa zegar demonstracyjny o 5 minut.</p>
+<section id="list"></section>
+<nav><button id="csv">Pobierz CSV</button><button id="print" class="light">Drukuj / PDF</button><button class="light" id="reset">Od początku</button></nav>
+<h2>Historia dyżuru</h2><ol id="log" aria-live="polite"></ol>
+<small>Dane istnieją tylko w tej karcie do odświeżenia. Demo nie łączy się z systemem szkolnym.</small></main>
+<script>
+const el=id=>document.getElementById(id);
+const pupils=['Uczeń A','Uczeń B','Uczeń C','Uczeń D'];
+let events,inside,clock;
+function time(minutes){return Math.floor(minutes/60)+':'+String(minutes%60).padStart(2,'0')}
+function toggle(i){
+  const leaving=inside.has(i);
+  if(leaving)inside.delete(i);else inside.set(i,time(clock));
+  events.push([time(clock),pupils[i],leaving?'Wyjście':'Wejście']);
+  clock+=5;render();
+}
+function render(){
+  el('summary').textContent='Obecni: '+inside.size+' z '+pupils.length+'  ·  Następny wpis: '+time(clock);
+  el('list').replaceChildren();el('log').replaceChildren();
+  pupils.forEach((name,i)=>{
+    const row=document.createElement('article'),label=document.createElement('strong'),info=document.createElement('span'),b=document.createElement('button');
+    label.textContent=name;info.textContent=inside.has(i)?'Obecność od '+inside.get(i):'Poza świetlicą';
+    label.append(info);b.textContent=inside.has(i)?'Wyjście':'Wejście';
+    b.className=inside.has(i)?'out':'';b.setAttribute('aria-label',b.textContent+' — '+name);
+    b.onclick=()=>{toggle(i);el('list').children[i].querySelector('button').focus()};
+    row.append(label,b);el('list').append(row);
+  });
+  events.slice().reverse().forEach(e=>{const li=document.createElement('li');li.textContent=e.join(' · ');el('log').append(li)});
+}
+function reset(){events=[];inside=new Map();clock=730;toggle(0);toggle(1);toggle(0)}
+el('csv').onclick=()=>{
+ const rows=[['Godzina','Uczeń','Zdarzenie'],...events].map(e=>e.join(';')).join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+rows],{type:'text/csv;charset=utf-8'}));
+ a.download='dyzur-demo.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+el('print').onclick=()=>window.print();el('reset').onclick=reset;reset();
+</script></html>

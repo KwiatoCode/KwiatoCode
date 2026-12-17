@@ -1,0 +1,17 @@
+{
+  "schema_version": "edition-v1",
+  "id": "830b0a87-9996-59ae-b742-360a93d1c366",
+  "instructions": "Rozwiąż równania w zbiorze liczb rzeczywistych. Zapisz obliczenia.",
+  "duration_minutes": 5,
+  "estimated_minutes": 3,
+  "total_points": 2,
+  "audience": "STUDENT",
+  "title": "Równania liniowe — karta pracy",
+  "questions": [
+    {
+      "number": 1,
+      "statement": "Rozwiąż równanie: −3x − 2 = 0.",
+      "points": 2
+    }
+  ]
+}

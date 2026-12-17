@@ -1,0 +1,8 @@
+{
+  "name": "@agentai/pdf-runtime",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Isolated CLI renderer; not bundled into the Next.js client.",
+  "dependencies": { "playwright-core": "1.63.0" }
+}

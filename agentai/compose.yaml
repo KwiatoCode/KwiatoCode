@@ -1,0 +1,85 @@
+name: agentai-portfolio
+services:
+  web:
+    build: ./apps/web
+    init: true
+    ports: ["127.0.0.1:3000:3000"]
+    environment:
+      AGENTAI_CONTAINER_MODE: "1"
+      AGENTAI_API_ORIGIN: http://api:8000
+      AGENTAI_LOCAL_TUTOR_MODE: "1"
+      AGENTAI_INTERNAL_TOKEN_FILE: /run/secrets/internal_token
+    secrets: [internal_token]
+    depends_on:
+      api: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "node", "scripts/docker-health.mjs"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 20s
+    networks: [frontend]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+  api:
+    build: ./apps/api
+    init: true
+    ports: ["127.0.0.1:8000:8000"]
+    environment:
+      AGENTAI_CONTAINER_MODE: "1"
+      AGENTAI_LOCAL_TUTOR_MODE: "1"
+      AGENTAI_INTERNAL_TOKEN_FILE: /run/secrets/internal_token
+      AGENTAI_AI_POLICY_FILE: /run/agentai-settings/ai-policy.json
+      AGENTAI_AI_LIVE_FILE: /run/agentai-settings/ai-live.json
+      AGENTAI_OPENAI_KEY_FILE: /run/agentai-live-secrets/openai-key.txt
+      AGENTAI_DB_HOST: postgres
+      AGENTAI_DB_PASSWORD_FILE: /run/secrets/postgres_password
+    secrets: [postgres_password, internal_token]
+    volumes:
+      - type: bind
+        source: ./.agentai/settings/ai
+        target: /run/agentai-settings
+        read_only: true
+        bind: {create_host_path: false}
+      - type: bind
+        source: ./.agentai/secrets/ai
+        target: /run/agentai-live-secrets
+        read_only: true
+        bind: {create_host_path: false}
+    depends_on:
+      postgres: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "python", "-m", "tools.docker_health"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 10s
+    networks: [frontend, backend]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+  postgres:
+    image: postgres:17-bookworm
+    environment:
+      POSTGRES_DB: agentai
+      POSTGRES_USER: agentai
+      POSTGRES_PASSWORD_FILE: /run/secrets/postgres_password
+      POSTGRES_HOST_AUTH_METHOD: scram-sha-256
+    secrets: [postgres_password]
+    volumes: ["postgres-data:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+      start_period: 15s
+    networks: [backend]
+networks:
+  frontend: {}
+  backend: {internal: true}
+volumes:
+  postgres-data: {}
+secrets:
+  internal_token:
+    file: ./.agentai/secrets/internal-token.txt
+  postgres_password:
+    file: ./.agentai/secrets/postgres-password.txt

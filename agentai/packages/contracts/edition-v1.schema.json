@@ -1,0 +1,275 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "oneOf": [
+    {
+      "$defs": {
+        "StudentQuestion": {
+          "additionalProperties": false,
+          "properties": {
+            "number": {
+              "maximum": 30,
+              "minimum": 1,
+              "title": "Number",
+              "type": "integer"
+            },
+            "points": {
+              "maximum": 4,
+              "minimum": 1,
+              "title": "Points",
+              "type": "integer"
+            },
+            "statement": {
+              "maxLength": 1800,
+              "minLength": 1,
+              "title": "Statement",
+              "type": "string"
+            }
+          },
+          "required": [
+            "number",
+            "statement",
+            "points"
+          ],
+          "title": "StudentQuestion",
+          "type": "object"
+        }
+      },
+      "$id": "urn:agentai:edition-v1:0",
+      "additionalProperties": false,
+      "properties": {
+        "audience": {
+          "const": "STUDENT",
+          "title": "Audience",
+          "type": "string"
+        },
+        "duration_minutes": {
+          "maximum": 180,
+          "minimum": 5,
+          "title": "Duration Minutes",
+          "type": "integer"
+        },
+        "estimated_minutes": {
+          "maximum": 360,
+          "minimum": 1,
+          "title": "Estimated Minutes",
+          "type": "integer"
+        },
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "instructions": {
+          "enum": [
+            "Rozwi\u0105\u017c r\u00f3wnania w zbiorze liczb rzeczywistych. Zapisz obliczenia.",
+            "Rozwi\u0105\u017c zadania. Zapisz obliczenia i uzasadnienia.",
+            "Rozwi\u0105\u017c zadania. W zadaniach otwartych zapisz obliczenia i uzasadnienia."
+          ],
+          "title": "Instructions",
+          "type": "string"
+        },
+        "questions": {
+          "items": {
+            "$ref": "#/$defs/StudentQuestion"
+          },
+          "maxItems": 30,
+          "minItems": 1,
+          "title": "Questions",
+          "type": "array"
+        },
+        "schema_version": {
+          "const": "edition-v1",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "title": {
+          "enum": [
+            "R\u00f3wnania liniowe \u2014 karta pracy",
+            "Matematyka \u2014 karta pracy",
+            "Matematyka \u2014 zadania maturalne"
+          ],
+          "title": "Title",
+          "type": "string"
+        },
+        "total_points": {
+          "maximum": 120,
+          "minimum": 1,
+          "title": "Total Points",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "schema_version",
+        "id",
+        "instructions",
+        "duration_minutes",
+        "estimated_minutes",
+        "total_points",
+        "audience",
+        "title",
+        "questions"
+      ],
+      "title": "StudentEdition",
+      "type": "object"
+    },
+    {
+      "$defs": {
+        "ScoringCriterion": {
+          "additionalProperties": false,
+          "properties": {
+            "criterion": {
+              "maxLength": 250,
+              "minLength": 1,
+              "pattern": "\\S",
+              "title": "Criterion",
+              "type": "string"
+            },
+            "points": {
+              "maximum": 2,
+              "minimum": 1,
+              "title": "Points",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "criterion",
+            "points"
+          ],
+          "title": "ScoringCriterion",
+          "type": "object"
+        },
+        "TeacherQuestion": {
+          "additionalProperties": false,
+          "properties": {
+            "answer": {
+              "maxLength": 300,
+              "minLength": 1,
+              "title": "Answer",
+              "type": "string"
+            },
+            "number": {
+              "maximum": 30,
+              "minimum": 1,
+              "title": "Number",
+              "type": "integer"
+            },
+            "points": {
+              "maximum": 4,
+              "minimum": 1,
+              "title": "Points",
+              "type": "integer"
+            },
+            "scoring_rubric": {
+              "items": {
+                "$ref": "#/$defs/ScoringCriterion"
+              },
+              "maxItems": 5,
+              "minItems": 1,
+              "title": "Scoring Rubric",
+              "type": "array"
+            },
+            "solution_steps": {
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 5,
+              "minItems": 1,
+              "title": "Solution Steps",
+              "type": "array"
+            },
+            "statement": {
+              "maxLength": 1800,
+              "minLength": 1,
+              "title": "Statement",
+              "type": "string"
+            }
+          },
+          "required": [
+            "number",
+            "statement",
+            "points",
+            "answer",
+            "solution_steps",
+            "scoring_rubric"
+          ],
+          "title": "TeacherQuestion",
+          "type": "object"
+        }
+      },
+      "$id": "urn:agentai:edition-v1:1",
+      "additionalProperties": false,
+      "properties": {
+        "audience": {
+          "const": "TEACHER",
+          "title": "Audience",
+          "type": "string"
+        },
+        "duration_minutes": {
+          "maximum": 180,
+          "minimum": 5,
+          "title": "Duration Minutes",
+          "type": "integer"
+        },
+        "estimated_minutes": {
+          "maximum": 360,
+          "minimum": 1,
+          "title": "Estimated Minutes",
+          "type": "integer"
+        },
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "instructions": {
+          "enum": [
+            "Rozwi\u0105\u017c r\u00f3wnania w zbiorze liczb rzeczywistych. Zapisz obliczenia.",
+            "Rozwi\u0105\u017c zadania. Zapisz obliczenia i uzasadnienia.",
+            "Rozwi\u0105\u017c zadania. W zadaniach otwartych zapisz obliczenia i uzasadnienia."
+          ],
+          "title": "Instructions",
+          "type": "string"
+        },
+        "questions": {
+          "items": {
+            "$ref": "#/$defs/TeacherQuestion"
+          },
+          "maxItems": 30,
+          "minItems": 1,
+          "title": "Questions",
+          "type": "array"
+        },
+        "schema_version": {
+          "const": "edition-v1",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "title": {
+          "maxLength": 150,
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "total_points": {
+          "maximum": 120,
+          "minimum": 1,
+          "title": "Total Points",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "schema_version",
+        "id",
+        "instructions",
+        "duration_minutes",
+        "estimated_minutes",
+        "total_points",
+        "audience",
+        "title",
+        "questions"
+      ],
+      "title": "TeacherEdition",
+      "type": "object"
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "$defs": {
+    "LinearEquationSpec": {
+      "additionalProperties": false,
+      "description": "Typed coefficients for the existing template. Never executable code.",
+      "properties": {
+        "a": {
+          "maximum": 9,
+          "minimum": -9,
+          "title": "A",
+          "type": "integer"
+        },
+        "b": {
+          "maximum": 9,
+          "minimum": -9,
+          "title": "B",
+          "type": "integer"
+        },
+        "c": {
+          "maximum": 99,
+          "minimum": -99,
+          "title": "C",
+          "type": "integer"
+        },
+        "domain": {
+          "const": "REAL",
+          "title": "Domain",
+          "type": "string"
+        },
+        "kind": {
+          "const": "LINEAR_EQUATION",
+          "title": "Kind",
+          "type": "string"
+        },
+        "variable": {
+          "const": "x",
+          "title": "Variable",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "variable",
+        "domain",
+        "a",
+        "b",
+        "c"
+      ],
+      "title": "LinearEquationSpec",
+      "type": "object"
+    },
+    "ScoringCriterion": {
+      "additionalProperties": false,
+      "properties": {
+        "criterion": {
+          "maxLength": 250,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Criterion",
+          "type": "string"
+        },
+        "points": {
+          "maximum": 2,
+          "minimum": 1,
+          "title": "Points",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "criterion",
+        "points"
+      ],
+      "title": "ScoringCriterion",
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Question v1 structure only. See docs/ETAP-7-KONTRAKT.md for cross-field rules.",
+  "properties": {
+    "answer": {
+      "maxLength": 80,
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Answer",
+      "type": "string"
+    },
+    "answer_type": {
+      "const": "SHORT",
+      "title": "Answer Type",
+      "type": "string"
+    },
+    "assumptions": {
+      "items": {
+        "const": "x \u2208 \u211d",
+        "type": "string"
+      },
+      "maxItems": 1,
+      "minItems": 1,
+      "title": "Assumptions",
+      "type": "array"
+    },
+    "difficulty": {
+      "enum": [
+        "P0",
+        "P1"
+      ],
+      "title": "Difficulty",
+      "type": "string"
+    },
+    "estimated_minutes": {
+      "maximum": 5,
+      "minimum": 1,
+      "title": "Estimated Minutes",
+      "type": "integer"
+    },
+    "id": {
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-5[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$",
+      "title": "Id",
+      "type": "string"
+    },
+    "number": {
+      "maximum": 10,
+      "minimum": 1,
+      "title": "Number",
+      "type": "integer"
+    },
+    "points": {
+      "maximum": 2,
+      "minimum": 1,
+      "title": "Points",
+      "type": "integer"
+    },
+    "review_reason": {
+      "const": "NOT_YET_VALIDATED",
+      "title": "Review Reason",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "question-v1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "scoring_rubric": {
+      "items": {
+        "$ref": "#/$defs/ScoringCriterion"
+      },
+      "maxItems": 2,
+      "minItems": 1,
+      "title": "Scoring Rubric",
+      "type": "array"
+    },
+    "skill_ids": {
+      "items": {
+        "enum": [
+          "linear-equations.one-step",
+          "linear-equations.two-step"
+        ],
+        "type": "string"
+      },
+      "maxItems": 1,
+      "minItems": 1,
+      "title": "Skill Ids",
+      "type": "array"
+    },
+    "solution_steps": {
+      "items": {
+        "maxLength": 250,
+        "minLength": 1,
+        "pattern": "\\S",
+        "type": "string"
+      },
+      "maxItems": 5,
+      "minItems": 1,
+      "title": "Solution Steps",
+      "type": "array"
+    },
+    "source_kind": {
+      "enum": [
+        "ORIGINAL",
+        "GENERATED"
+      ],
+      "title": "Source Kind",
+      "type": "string"
+    },
+    "source_refs": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 1,
+      "title": "Source Refs",
+      "type": "array"
+    },
+    "statement": {
+      "maxLength": 250,
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Statement",
+      "type": "string"
+    },
+    "template_version": {
+      "const": "linear-v1",
+      "title": "Template Version",
+      "type": "string"
+    },
+    "validator_status": {
+      "const": "REQUIRES_REVIEW",
+      "title": "Validator Status",
+      "type": "string"
+    },
+    "validator_version": {
+      "title": "Validator Version",
+      "type": "null"
+    },
+    "verification_spec": {
+      "$ref": "#/$defs/LinearEquationSpec"
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "number",
+    "difficulty",
+    "skill_ids",
+    "answer_type",
+    "statement",
+    "answer",
+    "solution_steps",
+    "points",
+    "scoring_rubric",
+    "estimated_minutes",
+    "assumptions",
+    "verification_spec",
+    "source_kind",
+    "source_refs",
+    "template_version",
+    "validator_status",
+    "validator_version",
+    "review_reason"
+  ],
+  "title": "Question",
+  "type": "object"
+}

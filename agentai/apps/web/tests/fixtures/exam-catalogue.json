@@ -1,0 +1,259 @@
+{
+  "version": "exam-v1",
+  "scope": "EXAM_PRACTICE",
+  "areas": [
+    {
+      "id": "I",
+      "title": "Liczby rzeczywiste"
+    },
+    {
+      "id": "II",
+      "title": "Wyrażenia algebraiczne"
+    },
+    {
+      "id": "III",
+      "title": "Równania i nierówności"
+    },
+    {
+      "id": "IV",
+      "title": "Układy równań"
+    },
+    {
+      "id": "V",
+      "title": "Funkcje"
+    },
+    {
+      "id": "VI",
+      "title": "Ciągi"
+    },
+    {
+      "id": "VII",
+      "title": "Trygonometria"
+    },
+    {
+      "id": "VIII",
+      "title": "Planimetria"
+    },
+    {
+      "id": "IX",
+      "title": "Geometria analityczna"
+    },
+    {
+      "id": "X",
+      "title": "Stereometria"
+    },
+    {
+      "id": "XI",
+      "title": "Kombinatoryka"
+    },
+    {
+      "id": "XII",
+      "title": "Prawdopodobieństwo i statystyka"
+    },
+    {
+      "id": "XIII",
+      "title": "Optymalizacja"
+    }
+  ],
+  "skills": [
+    {
+      "id": "discount_original",
+      "area_id": "I",
+      "title": "Cena przed obniżką",
+      "max_count": 30,
+      "format": "CHOICE"
+    },
+    {
+      "id": "power_rules",
+      "area_id": "I",
+      "title": "Potęgi o naturalnych wykładnikach",
+      "max_count": 30,
+      "format": "TRUE_FALSE"
+    },
+    {
+      "id": "square_difference",
+      "area_id": "II",
+      "title": "Kwadrat różnicy",
+      "max_count": 30,
+      "format": "CHOICE"
+    },
+    {
+      "id": "shopping_expression",
+      "area_id": "II",
+      "title": "Wyrażenie opisujące koszt zakupów",
+      "max_count": 30,
+      "format": "OPEN"
+    },
+    {
+      "id": "fraction_equation",
+      "area_id": "III",
+      "title": "Równanie z ilorazem",
+      "max_count": 30,
+      "format": "CHOICE"
+    },
+    {
+      "id": "quadratic_roots",
+      "area_id": "III",
+      "title": "Dwa pierwiastki równania kwadratowego",
+      "max_count": 30,
+      "format": "OPEN"
+    },
+    {
+      "id": "ticket_system",
+      "area_id": "IV",
+      "title": "Liczby biletów dwóch rodzajów",
+      "max_count": 30,
+      "format": "OPEN"
+    },
+    {
+      "id": "system_statements",
+      "area_id": "IV",
+      "title": "Sprawdzenie rozwiązania układu",
+      "max_count": 30,
+      "format": "TRUE_FALSE"
+    },
+    {
+      "id": "function_linear_value",
+      "area_id": "V",
+      "title": "Wartość funkcji liniowej",
+      "max_count": 30,
+      "format": "CHOICE"
+    },
+    {
+      "id": "optimize_revenue",
+      "area_id": "XIII",
+      "title": "Największy przychód ze sprzedaży biletów",
+      "max_count": 30,
+      "format": "OPEN"
+    },
+    {
+      "id": "parabola_statements",
+      "area_id": "V",
+      "title": "Własności paraboli z postaci kanonicznej",
+      "max_count": 30,
+      "format": "TRUE_FALSE"
+    },
+    {
+      "id": "fence_optimization",
+      "area_id": "XIII",
+      "title": "Największe pole ogrodzonej działki",
+      "max_count": 30,
+      "format": "OPEN"
+    },
+    {
+      "id": "arithmetic_savings",
+      "area_id": "VI",
+      "title": "Suma regularnych oszczędności",
+      "max_count": 30,
+      "format": "OPEN"
+    },
+    {
+      "id": "geometric_term",
+      "area_id": "VI",
+      "title": "Czwarty wyraz ciągu geometrycznego",
+      "max_count": 30,
+      "format": "CHOICE"
+    },
+    {
+      "id": "ladder_height",
+      "area_id": "VII",
+      "title": "Drabina i stosunki trygonometryczne",
+      "max_count": 30,
+      "format": "OPEN"
+    },
+    {
+      "id": "trig_statements",
+      "area_id": "VII",
+      "title": "Sinus, cosinus i tangens kąta ostrego",
+      "max_count": 30,
+      "format": "TRUE_FALSE"
+    },
+    {
+      "id": "rectangle_diagonal",
+      "area_id": "VIII",
+      "title": "Obwód prostokąta i przekątna",
+      "max_count": 30,
+      "format": "OPEN"
+    },
+    {
+      "id": "trapezoid_area",
+      "area_id": "VIII",
+      "title": "Pole trapezu",
+      "max_count": 30,
+      "format": "CHOICE"
+    },
+    {
+      "id": "midpoint_ordinate",
+      "area_id": "IX",
+      "title": "Druga współrzędna środka odcinka",
+      "max_count": 30,
+      "format": "CHOICE"
+    },
+    {
+      "id": "line_coefficients",
+      "area_id": "IX",
+      "title": "Równanie prostej przez dwa punkty",
+      "max_count": 30,
+      "format": "OPEN"
+    },
+    {
+      "id": "box_volume_diagonal",
+      "area_id": "X",
+      "title": "Objętość i przekątna prostopadłościanu",
+      "max_count": 30,
+      "format": "OPEN"
+    },
+    {
+      "id": "cone_volume",
+      "area_id": "X",
+      "title": "Objętość stożka",
+      "max_count": 30,
+      "format": "CHOICE"
+    },
+    {
+      "id": "mixed_pair",
+      "area_id": "XI",
+      "title": "Wybór dwuosobowej reprezentacji",
+      "max_count": 30,
+      "format": "CHOICE"
+    },
+    {
+      "id": "four_person_team",
+      "area_id": "XI",
+      "title": "Wybór czteroosobowej reprezentacji",
+      "max_count": 30,
+      "format": "OPEN"
+    },
+    {
+      "id": "urn_probability",
+      "area_id": "XII",
+      "title": "Losowanie jednej kuli",
+      "max_count": 30,
+      "format": "CHOICE"
+    },
+    {
+      "id": "urn_statements",
+      "area_id": "XII",
+      "title": "Losowanie bez zwracania",
+      "max_count": 30,
+      "format": "TRUE_FALSE"
+    },
+    {
+      "id": "missing_mean",
+      "area_id": "XII",
+      "title": "Brakujący wynik, średnia i rozstęp",
+      "max_count": 30,
+      "format": "OPEN"
+    },
+    {
+      "id": "median_statements",
+      "area_id": "XII",
+      "title": "Mediana i rozstęp pięciu obserwacji",
+      "max_count": 30,
+      "format": "TRUE_FALSE"
+    }
+  ],
+  "limitations": [
+    "Zadania autorskie, nieoficjalne."
+  ]
+}

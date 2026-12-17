@@ -1,0 +1,1509 @@
+{
+  "schema_version": "worksheet-v3",
+  "template_version": "exam-v1",
+  "provider": "exam",
+  "status": "REQUIRES_REVIEW",
+  "title": "Matematyka — zadania maturalne",
+  "parameters": {
+    "topic": "EXAM_MATHEMATICS",
+    "kind": "WORKSHEET",
+    "difficulty": "P1",
+    "count": 30,
+    "duration_minutes": 120,
+    "seed": 2079,
+    "skill_ids": [
+      "discount_original",
+      "power_rules",
+      "square_difference",
+      "shopping_expression",
+      "fraction_equation",
+      "quadratic_roots",
+      "ticket_system",
+      "system_statements",
+      "function_linear_value",
+      "optimize_revenue",
+      "parabola_statements",
+      "fence_optimization",
+      "arithmetic_savings",
+      "geometric_term",
+      "ladder_height",
+      "trig_statements",
+      "rectangle_diagonal",
+      "trapezoid_area",
+      "midpoint_ordinate",
+      "line_coefficients",
+      "box_volume_diagonal",
+      "cone_volume",
+      "mixed_pair",
+      "four_person_team",
+      "urn_probability",
+      "urn_statements",
+      "missing_mean",
+      "median_statements"
+    ]
+  },
+  "total_points": 55,
+  "estimated_minutes": 148,
+  "questions": [
+    {
+      "schema_version": "question-v3",
+      "id": "bc8c0453-acda-523f-9b04-ec38d52f2050",
+      "number": 1,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.fence_optimization"
+      ],
+      "answer_type": "OPEN",
+      "statement": "Prostokątną działkę przy prostej ścianie ogrodzono z trzech pozostałych stron. Dostępne jest 44 m ogrodzenia; całość należy wykorzystać. Nie planuje się bramy. Jaką długość powinien mieć bok prostopadły do ściany, aby pole było największe? Podaj najpierw długość w metrach, a następnie największe pole w m².\nZapisz obliczenia i uzasadnienia.",
+      "answer": "11;242",
+      "solution_steps": [
+        "Dwa boki prostopadłe mają długość x, a trzeci 44−2x, gdzie 0<x<22.",
+        "Pole P(x)=x(44−2x)=−2(x−11)²+242.",
+        "Maksimum 242 m² otrzymujemy dla x=11 m; trzeci bok ma 22 m."
+      ],
+      "points": 4,
+      "scoring_rubric": [
+        {
+          "criterion": "Zapisanie modelu P(x)=x(L−2x) oraz dziedziny 0<x<L/2.",
+          "points": 1
+        },
+        {
+          "criterion": "Wyznaczenie argumentu wierzchołka x=11.",
+          "points": 1
+        },
+        {
+          "criterion": "Uzasadnienie maksimum pola z ujemnego współczynnika kwadratowego i przynależności argumentu do dziedziny.",
+          "points": 1
+        },
+        {
+          "criterion": "Podanie długości 11 m oraz największego pola 242 m².",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 12,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "fence_optimization",
+        "seed": 940233304,
+        "difficulty": "P1",
+        "parameters": {
+          "fence": 44
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "aa97b5c6-382b-5441-9155-22e195280b23",
+      "number": 2,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.median_statements"
+      ],
+      "answer_type": "TRUE_FALSE",
+      "statement": "Zarejestrowano pięć czasów oczekiwania (w minutach): 3, 5, 13, 18, 19. Oceń stwierdzenia.\n1. Mediana wynosi 13 min.\n2. Rozstęp wynosi 17 min.\nWpisz dwie litery w kolejności stwierdzeń: PP, PF, FP albo FF (P — prawda, F — fałsz).",
+      "answer": "PF",
+      "solution_steps": [
+        "W uporządkowanym zbiorze pięciu wyników mediana jest trzecia: 13 min.",
+        "Rozstęp wynosi 19−3=16 min."
+      ],
+      "points": 1,
+      "scoring_rubric": [
+        {
+          "criterion": "Poprawna ocena zarówno mediany, jak i rozstępu.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 2,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "median_statements",
+        "seed": 930289206,
+        "difficulty": "P1",
+        "parameters": {
+          "v0": 3,
+          "v1": 5,
+          "v2": 13,
+          "v3": 18,
+          "v4": 19,
+          "median_claim": 13,
+          "range_claim": 17
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "e9a026fb-5621-5ad7-ab00-6ffd833258e3",
+      "number": 3,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.power_rules"
+      ],
+      "answer_type": "TRUE_FALSE",
+      "statement": "Oceń oba stwierdzenia.\n1. 5^8 · 5^1 = 5^10.\n2. (5^8)^1 = 5^9.\nWpisz dwie litery w kolejności stwierdzeń: PP, PF, FP albo FF (P — prawda, F — fałsz).",
+      "answer": "FF",
+      "solution_steps": [
+        "Iloczyn potęg o tej samej podstawie ma wykładnik 8+1=9.",
+        "Potęga potęgi ma wykładnik 8·1=8."
+      ],
+      "points": 1,
+      "scoring_rubric": [
+        {
+          "criterion": "Poprawna ocena obu stwierdzeń dotyczących działań na potęgach.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 2,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "power_rules",
+        "seed": 404533199,
+        "difficulty": "P1",
+        "parameters": {
+          "base": 5,
+          "a": 8,
+          "b": 1,
+          "claim1": 1,
+          "claim2": 1
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "4091550b-09a9-52ce-a539-be4c94d37920",
+      "number": 4,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.arithmetic_savings"
+      ],
+      "answer_type": "OPEN",
+      "statement": "W pierwszym tygodniu Lena odłożyła 30 zł. W każdym następnym odkłada o 5 zł więcej niż tydzień wcześniej. Ile łącznie odłoży przez 7 tygodni? Podaj kwotę w złotych.\nZapisz obliczenia i uzasadnienia.",
+      "answer": "315",
+      "solution_steps": [
+        "Kwoty tworzą ciąg arytmetyczny: a₁=30, r=5.",
+        "W ostatnim tygodniu odłożono a7=30+(7−1)·5=60 zł.",
+        "Suma wynosi 7·(30+60)/2=315 zł."
+      ],
+      "points": 2,
+      "scoring_rubric": [
+        {
+          "criterion": "Ustalenie parametrów sumy ciągu arytmetycznego lub równoważnego modelu oszczędności.",
+          "points": 1
+        },
+        {
+          "criterion": "Poprawne zsumowanie wpłat i wynik 315 zł.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 6,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "arithmetic_savings",
+        "seed": 342922183,
+        "difficulty": "P1",
+        "parameters": {
+          "first": 30,
+          "increment": 5,
+          "weeks": 7
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "012831db-0a6a-5c2b-b8fc-509ea39d6b9a",
+      "number": 5,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.square_difference"
+      ],
+      "answer_type": "CHOICE",
+      "statement": "Oblicz wartość wyrażenia 10² − 2 · 10 · 4 + 4².\nA. 196\nB. 116\nC. 84\nD. 36\nWybierz jedną odpowiedź. Wpisz tylko A, B, C albo D.",
+      "answer": "D",
+      "solution_steps": [
+        "Korzystamy ze wzoru a²−2ab+b²=(a−b)².",
+        "(10−4)² = 6² = 36."
+      ],
+      "points": 1,
+      "scoring_rubric": [
+        {
+          "criterion": "Poprawne obliczenie kwadratu różnicy.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 2,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "square_difference",
+        "seed": 240302887,
+        "difficulty": "P1",
+        "parameters": {
+          "a": 10,
+          "b": 4,
+          "A_n": 196,
+          "A_d": 1,
+          "B_n": 116,
+          "B_d": 1,
+          "C_n": 84,
+          "C_d": 1,
+          "D_n": 36,
+          "D_d": 1
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "e719e725-b820-50d8-91c7-88f88d8f98cb",
+      "number": 6,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.rectangle_diagonal"
+      ],
+      "answer_type": "OPEN",
+      "statement": "Prostokąt ma obwód 434 cm, a jeden bok ma długość 85 cm. Oblicz długość drugiego boku i przekątnej. Podaj najpierw długość boku, a następnie przekątnej, w cm.\nZapisz obliczenia i uzasadnienia.",
+      "answer": "132;157",
+      "solution_steps": [
+        "Z 2(85+b)=434 wynika 85+b=217.",
+        "Drugi bok b=217−85=132 cm.",
+        "Przekątna spełnia d²=85²+132²=24649, więc d=157 cm."
+      ],
+      "points": 3,
+      "scoring_rubric": [
+        {
+          "criterion": "Zapisanie równania obwodu i obliczenie połowy obwodu.",
+          "points": 1
+        },
+        {
+          "criterion": "Wyznaczenie długości drugiego boku 132 cm.",
+          "points": 1
+        },
+        {
+          "criterion": "Zastosowanie twierdzenia Pitagorasa i przekątna 157 cm.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 9,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "rectangle_diagonal",
+        "seed": 310700881,
+        "difficulty": "P1",
+        "parameters": {
+          "side": 85,
+          "perimeter": 434
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "d32f5b48-ce54-5f40-8d03-c672961cdf16",
+      "number": 7,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.trig_statements"
+      ],
+      "answer_type": "TRUE_FALSE",
+      "statement": "Kąt α jest ostry i sin α=4/5. Oceń stwierdzenia.\n1. cos α=3/5.\n2. tg α=3/2.\nWpisz dwie litery w kolejności stwierdzeń: PP, PF, FP albo FF (P — prawda, F — fałsz).",
+      "answer": "PF",
+      "solution_steps": [
+        "Cosinus jest dodatni. Z sin²α+cos²α=1 otrzymujemy cos α=3/5.",
+        "tg α=sin α/cos α=4/3."
+      ],
+      "points": 1,
+      "scoring_rubric": [
+        {
+          "criterion": "Poprawna ocena obu wartości trygonometrycznych dla kąta ostrego.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 2,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "trig_statements",
+        "seed": 258352568,
+        "difficulty": "P1",
+        "parameters": {
+          "u": 8,
+          "v": 6,
+          "w": 10,
+          "cos_claim_n": 6,
+          "tan_claim_n": 9
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "dcbe6468-e708-5a45-80bb-7d08556856d0",
+      "number": 8,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.fraction_equation"
+      ],
+      "answer_type": "CHOICE",
+      "statement": "Rozwiąż równanie (x + 13)/2 = -7.\nA. -27\nB. -1\nC. -33/2\nD. -14\nWybierz jedną odpowiedź. Wpisz tylko A, B, C albo D.",
+      "answer": "A",
+      "solution_steps": [
+        "Mnożymy obie strony przez 2: x + 13 = -14.",
+        "Odejmujemy 13: x = -27."
+      ],
+      "points": 1,
+      "scoring_rubric": [
+        {
+          "criterion": "Wyznaczenie rozwiązania równania po poprawnym usunięciu mianownika.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 2,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "fraction_equation",
+        "seed": 929422033,
+        "difficulty": "P1",
+        "parameters": {
+          "a": 13,
+          "b": 2,
+          "c": -7,
+          "A_n": -27,
+          "A_d": 1,
+          "B_n": -1,
+          "B_d": 1,
+          "C_n": -33,
+          "C_d": 2,
+          "D_n": -14,
+          "D_d": 1
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "ffcd9a3e-4117-5383-80c0-2fa7cb85e1a2",
+      "number": 9,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.midpoint_ordinate"
+      ],
+      "answer_type": "CHOICE",
+      "statement": "Dane są punkty A=(15;12) i B=(11;5). Jaka jest druga współrzędna (y) środka odcinka AB?\nA. 17\nB. -7/2\nC. 17/2\nD. 13\nWybierz jedną odpowiedź. Wpisz tylko A, B, C albo D.",
+      "answer": "C",
+      "solution_steps": [
+        "Współrzędna y środka jest średnią współrzędnych y końców odcinka.",
+        "yS=(12+(5))/2=17/2."
+      ],
+      "points": 1,
+      "scoring_rubric": [
+        {
+          "criterion": "Wyznaczenie średniej arytmetycznej drugich współrzędnych.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 2,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "midpoint_ordinate",
+        "seed": 47726763,
+        "difficulty": "P1",
+        "parameters": {
+          "x1": 15,
+          "x2": 11,
+          "y1": 12,
+          "y2": 5,
+          "A_n": 17,
+          "A_d": 1,
+          "B_n": -7,
+          "B_d": 2,
+          "C_n": 17,
+          "C_d": 2,
+          "D_n": 13,
+          "D_d": 1
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "44d51911-490c-5c3d-9c37-8ef9b4bdc667",
+      "number": 10,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.ticket_system"
+      ],
+      "answer_type": "OPEN",
+      "statement": "Na warsztaty sprzedano łącznie 27 biletów: normalne po 10 zł i ulgowe po 6 zł. Wpływy wyniosły 190 zł. Ile sprzedano biletów normalnych, a ile ulgowych? Podaj najpierw liczbę biletów normalnych, a następnie ulgowych.\nZapisz obliczenia i uzasadnienia.",
+      "answer": "7;20",
+      "solution_steps": [
+        "Dla x biletów normalnych i y ulgowych: x+y=27, 10x+6y=190.",
+        "Podstawiamy y=27−x: 4x=28, więc x=7.",
+        "y=27−7=20. Sprawdzenie wpływów: 10·7+6·20=190."
+      ],
+      "points": 3,
+      "scoring_rubric": [
+        {
+          "criterion": "Zapisanie obu równań opisujących liczbę biletów i wpływy.",
+          "points": 1
+        },
+        {
+          "criterion": "Poprawna eliminacja niewiadomej i wyznaczenie x=7.",
+          "points": 1
+        },
+        {
+          "criterion": "Wyznaczenie y=20 i przypisanie obu wyników właściwym rodzajom biletów.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 9,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "ticket_system",
+        "seed": 262186240,
+        "difficulty": "P1",
+        "parameters": {
+          "adult_price": 10,
+          "reduced_price": 6,
+          "total": 27,
+          "revenue": 190
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "98c152bd-4e31-59c0-b4b6-fbdf4a668ba1",
+      "number": 11,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.box_volume_diagonal"
+      ],
+      "answer_type": "OPEN",
+      "statement": "Prostopadłościan ma krawędzie 2 cm, 6 cm i 9 cm. Oblicz jego objętość w cm³ oraz długość przekątnej bryły w cm. Podaj najpierw objętość, a następnie długość przekątnej.\nZapisz obliczenia i uzasadnienia.",
+      "answer": "108;11",
+      "solution_steps": [
+        "Objętość V=2·6·9=108 cm³.",
+        "Kwadrat przekątnej podstawy to 2²+6²=40.",
+        "Przekątna bryły spełnia D²=40+9²=121, więc D=11 cm."
+      ],
+      "points": 3,
+      "scoring_rubric": [
+        {
+          "criterion": "Obliczenie objętości 108 cm³.",
+          "points": 1
+        },
+        {
+          "criterion": "Prawidłowe zastosowanie twierdzenia Pitagorasa w przestrzeni: D²=a²+b²+c².",
+          "points": 1
+        },
+        {
+          "criterion": "Wyznaczenie dodatniej przekątnej 11 cm.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 9,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "box_volume_diagonal",
+        "seed": 531960674,
+        "difficulty": "P1",
+        "parameters": {
+          "a": 2,
+          "b": 6,
+          "c": 9,
+          "diagonal": 11
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "a312c317-2370-5220-9d0f-cc2af19f59da",
+      "number": 12,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.mixed_pair"
+      ],
+      "answer_type": "CHOICE",
+      "statement": "W grupie jest 14 dziewcząt i 9 chłopców. Na ile sposobów można wybrać reprezentację złożoną z jednej dziewczyny i jednego chłopca? Osoby nie pełnią dodatkowych funkcji.\nA. 252\nB. 253\nC. 126\nD. 23\nWybierz jedną odpowiedź. Wpisz tylko A, B, C albo D.",
+      "answer": "C",
+      "solution_steps": [
+        "Dziewczynę można wybrać na 14 sposobów, a chłopca na 9 sposobów.",
+        "Reguła mnożenia daje 14·9=126 reprezentacji."
+      ],
+      "points": 1,
+      "scoring_rubric": [
+        {
+          "criterion": "Zastosowanie reguły mnożenia do dwóch niezależnych wyborów.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 2,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "mixed_pair",
+        "seed": 99675478,
+        "difficulty": "P1",
+        "parameters": {
+          "girls": 14,
+          "boys": 9,
+          "A_n": 252,
+          "A_d": 1,
+          "B_n": 253,
+          "B_d": 1,
+          "C_n": 126,
+          "C_d": 1,
+          "D_n": 23,
+          "D_d": 1
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "be09743c-e807-5161-98f8-7aa4ec90d778",
+      "number": 13,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.parabola_statements"
+      ],
+      "answer_type": "TRUE_FALSE",
+      "statement": "Dana jest funkcja f(x)=4(x − 7)² − 12 dla wszystkich liczb rzeczywistych. Oceń stwierdzenia.\n1. Osią symetrii wykresu jest prosta x=8.\n2. Najmniejsza wartość funkcji wynosi -11.\nWpisz dwie litery w kolejności stwierdzeń: PP, PF, FP albo FF (P — prawda, F — fałsz).",
+      "answer": "FF",
+      "solution_steps": [
+        "Wierzchołek paraboli ma współrzędne (7;-12), a oś symetrii to x=7.",
+        "Współczynnik 4 jest dodatni, więc f(x)≥-12; równość zachodzi dla x=7."
+      ],
+      "points": 1,
+      "scoring_rubric": [
+        {
+          "criterion": "Poprawna ocena osi symetrii i najmniejszej wartości funkcji.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 2,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "parabola_statements",
+        "seed": 726881956,
+        "difficulty": "P1",
+        "parameters": {
+          "a": 4,
+          "h": 7,
+          "k": -12,
+          "axis_claim": 8,
+          "minimum_claim": -11
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "ba698773-1c77-5470-a527-9cdfc60992df",
+      "number": 14,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.optimize_revenue"
+      ],
+      "answer_type": "OPEN",
+      "statement": "Organizator warsztatów przyjął model sprzedaży: przy cenie biletu 25 zł sprzeda 55 biletów, a podwyżka o każde 1 zł zmniejsza przewidywaną sprzedaż o 1 biletów. Rozpatruje podwyżkę x zł w przedziale 0≤x≤55; liczba biletów według modelu nie może być ujemna. Wyznacz cenę biletu dającą największy przewidywany przychód oraz ten przychód. Podaj najpierw cenę biletu, a następnie przychód, w złotych.\nZapisz obliczenia i uzasadnienia.",
+      "answer": "40;1600",
+      "solution_steps": [
+        "Przychód R(x)=(25+x)(55−1x), dla 0≤x≤55.",
+        "R(x)=−1x²+30x+1375, więc wierzchołek ma x=15.",
+        "Współczynnik przy x² jest ujemny, a 15 należy do dziedziny: tutaj jest maksimum.",
+        "Cena wynosi 25+15=40 zł, a przychód 1600 zł."
+      ],
+      "points": 4,
+      "scoring_rubric": [
+        {
+          "criterion": "Zapisanie przychodu jako iloczynu ceny i liczby biletów z uwzględnieniem dziedziny.",
+          "points": 1
+        },
+        {
+          "criterion": "Wyznaczenie argumentu wierzchołka x=15.",
+          "points": 1
+        },
+        {
+          "criterion": "Uzasadnienie, że otrzymany argument daje maksimum w rozpatrywanym przedziale.",
+          "points": 1
+        },
+        {
+          "criterion": "Podanie ceny 40 zł i największego przychodu 1600 zł.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 12,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "optimize_revenue",
+        "seed": 819222475,
+        "difficulty": "P1",
+        "parameters": {
+          "base_price": 25,
+          "base_quantity": 55,
+          "step_drop": 1
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "b9645561-afe1-55e0-b79a-02517199242e",
+      "number": 15,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.missing_mean"
+      ],
+      "answer_type": "OPEN",
+      "statement": "Czasy czterech przejazdów, w minutach, wynoszą 28, 27, 29, x. Ich średnia arytmetyczna wynosi 24. Oblicz x i rozstęp czterech czasów. Podaj najpierw brakujący czas, a następnie rozstęp.\nZapisz obliczenia i uzasadnienia.",
+      "answer": "12;17",
+      "solution_steps": [
+        "Suma czasów wynosi 4·24=96 minut.",
+        "x=96−(28+27+29)=12 minut.",
+        "Rozstęp to maksimum minus minimum: 29−12=17 minut."
+      ],
+      "points": 3,
+      "scoring_rubric": [
+        {
+          "criterion": "Wyznaczenie sumy czterech czasów 96.",
+          "points": 1
+        },
+        {
+          "criterion": "Obliczenie brakującego czasu x=12.",
+          "points": 1
+        },
+        {
+          "criterion": "Obliczenie rozstępu 17 z uwzględnieniem brakującego czasu.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 9,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "missing_mean",
+        "seed": 151697282,
+        "difficulty": "P1",
+        "parameters": {
+          "mean": 24,
+          "a": 28,
+          "b": 27,
+          "c": 29
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "b0f4a64b-213e-5ec3-b05f-e453af872021",
+      "number": 16,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.discount_original"
+      ],
+      "answer_type": "CHOICE",
+      "statement": "Po obniżce o 40% plecak kosztuje 60 zł. Ile kosztował przed obniżką?\nA. 36\nB. 60\nC. 100\nD. 84\nWybierz jedną odpowiedź. Wpisz tylko A, B, C albo D.",
+      "answer": "C",
+      "solution_steps": [
+        "Po obniżce pozostaje 60% ceny początkowej.",
+        "Cena początkowa to 60 : 0.6 = 100 zł."
+      ],
+      "points": 1,
+      "scoring_rubric": [
+        {
+          "criterion": "Wyznaczenie ceny przed obniżką przez podzielenie ceny końcowej przez właściwy ułamek.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 2,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "discount_original",
+        "seed": 105084449,
+        "difficulty": "P1",
+        "parameters": {
+          "sale": 60,
+          "discount": 40,
+          "A_n": 36,
+          "A_d": 1,
+          "B_n": 60,
+          "B_d": 1,
+          "C_n": 100,
+          "C_d": 1,
+          "D_n": 84,
+          "D_d": 1
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "3e31012b-c6b2-531f-9927-00428cd0412e",
+      "number": 17,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.geometric_term"
+      ],
+      "answer_type": "CHOICE",
+      "statement": "Ciąg geometryczny ma pierwszy wyraz a₁=2 i iloraz q=3. Ile wynosi jego czwarty wyraz?\nA. 54\nB. 11\nC. 162\nD. 18\nWybierz jedną odpowiedź. Wpisz tylko A, B, C albo D.",
+      "answer": "A",
+      "solution_steps": [
+        "Dla ciągu geometrycznego aₙ=a₁·qⁿ⁻¹.",
+        "a₄=2·3³=54."
+      ],
+      "points": 1,
+      "scoring_rubric": [
+        {
+          "criterion": "Wyznaczenie a₄ przy użyciu trzech mnożeń przez iloraz.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 2,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "geometric_term",
+        "seed": 875801071,
+        "difficulty": "P1",
+        "parameters": {
+          "first": 2,
+          "ratio": 3,
+          "A_n": 54,
+          "A_d": 1,
+          "B_n": 11,
+          "B_d": 1,
+          "C_n": 162,
+          "C_d": 1,
+          "D_n": 18,
+          "D_d": 1
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "f0510e88-aee6-5f84-9527-84a3fbe6465b",
+      "number": 18,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.shopping_expression"
+      ],
+      "answer_type": "OPEN",
+      "statement": "Zeszyt kosztuje x zł, a długopis jest o 3 zł tańszy (x > 3). Kupiono 7 zeszytów i 9 długopisów. Zapisz łączny koszt w postaci ax+b. Podaj najpierw współczynnik a, a następnie b.\nZapisz obliczenia i uzasadnienia.",
+      "answer": "16;-27",
+      "solution_steps": [
+        "Koszt zeszytów to 7x, a długopisów 9(x−3).",
+        "Po redukcji wyrazów podobnych koszt wynosi 16x−27."
+      ],
+      "points": 2,
+      "scoring_rubric": [
+        {
+          "criterion": "Zapisanie kosztu jako 7x+9(x−3).",
+          "points": 1
+        },
+        {
+          "criterion": "Poprawne współczynniki a=16, b=-27.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 6,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "shopping_expression",
+        "seed": 444145172,
+        "difficulty": "P1",
+        "parameters": {
+          "notebooks": 7,
+          "pens": 9,
+          "discount": 3
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "107058dd-9fca-51b8-ae14-5cf3313320d5",
+      "number": 19,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.trapezoid_area"
+      ],
+      "answer_type": "CHOICE",
+      "statement": "Trapez ma podstawy długości 13 cm i 16 cm oraz wysokość 13 cm. Jakie jest jego pole w cm²?\nA. 39/2\nB. 377\nC. 377/2\nD. 21\nWybierz jedną odpowiedź. Wpisz tylko A, B, C albo D.",
+      "answer": "C",
+      "solution_steps": [
+        "Pole trapezu jest połową iloczynu sumy długości podstaw i wysokości.",
+        "P=(13+16)·13/2=377/2 cm²."
+      ],
+      "points": 1,
+      "scoring_rubric": [
+        {
+          "criterion": "Poprawne obliczenie pola z obu podstaw i wysokości.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 2,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "trapezoid_area",
+        "seed": 280978525,
+        "difficulty": "P1",
+        "parameters": {
+          "a": 13,
+          "b": 16,
+          "height": 13,
+          "A_n": 39,
+          "A_d": 2,
+          "B_n": 377,
+          "B_d": 1,
+          "C_n": 377,
+          "C_d": 2,
+          "D_n": 21,
+          "D_d": 1
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "4b981625-5ed1-561b-b167-306a2086158f",
+      "number": 20,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.ladder_height"
+      ],
+      "answer_type": "OPEN",
+      "statement": "Drabina długości 65 dm opiera się o pionową ścianę na poziomym podłożu. Dla kąta α między drabiną a podłożem sin α=33/65. Oblicz wysokość oparcia drabiny i odległość jej dolnego końca od ściany. Podaj najpierw wysokość, a następnie odległość od ściany, w dm.\nZapisz obliczenia i uzasadnienia.",
+      "answer": "33;56",
+      "solution_steps": [
+        "Wysokość h=65·33/65=33 dm.",
+        "Z twierdzenia Pitagorasa d²=65²−(33)²=3136.",
+        "Długość jest dodatnia, więc d=56 dm."
+      ],
+      "points": 3,
+      "scoring_rubric": [
+        {
+          "criterion": "Zastosowanie sinusa i obliczenie wysokości 33 dm.",
+          "points": 1
+        },
+        {
+          "criterion": "Zapisanie poprawnej zależności geometrycznej lub trygonometrycznej wyznaczającej odległość od ściany.",
+          "points": 1
+        },
+        {
+          "criterion": "Wybranie dodatniej długości 56 dm.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 9,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "ladder_height",
+        "seed": 343195090,
+        "difficulty": "P1",
+        "parameters": {
+          "u": 33,
+          "v": 56,
+          "w": 65,
+          "length": 65
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "c21c0c1f-24b7-5e09-b36f-7025c219d0d8",
+      "number": 21,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.quadratic_roots"
+      ],
+      "answer_type": "OPEN",
+      "statement": "Rozwiąż równanie x² + 19x + 90 = 0. Podaj dwa pierwiastki w kolejności rosnącej.\nZapisz obliczenia i uzasadnienia.",
+      "answer": "-10;-9",
+      "solution_steps": [
+        "Lewą stronę rozkładamy: (x + 10)(x + 9) = 0.",
+        "Iloczyn jest zerem, więc x=-10 lub x=-9."
+      ],
+      "points": 2,
+      "scoring_rubric": [
+        {
+          "criterion": "Poprawny rozkład trójmianu na czynniki lub obliczenie wyróżnika.",
+          "points": 1
+        },
+        {
+          "criterion": "Wyznaczenie obu pierwiastków -10 i -9.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 6,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "quadratic_roots",
+        "seed": 916075380,
+        "difficulty": "P1",
+        "parameters": {
+          "first": -10,
+          "second": -9
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "d5ec1d9f-c9c0-5919-93bf-df02e6b89483",
+      "number": 22,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.line_coefficients"
+      ],
+      "answer_type": "OPEN",
+      "statement": "Prosta przechodzi przez A=(1;-1) i B=(8;20). Zapisz jej równanie w postaci y=mx+b. Podaj najpierw współczynnik m, a następnie b.\nZapisz obliczenia i uzasadnienia.",
+      "answer": "3;-4",
+      "solution_steps": [
+        "m=(20−(-1))/(8−(1))=3.",
+        "Podstawiamy punkt A: b=-1−(3)·(1)=-4."
+      ],
+      "points": 2,
+      "scoring_rubric": [
+        {
+          "criterion": "Obliczenie współczynnika kierunkowego m=3.",
+          "points": 1
+        },
+        {
+          "criterion": "Wyznaczenie wyrazu wolnego b=-4 z jednej pary współrzędnych.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 6,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "line_coefficients",
+        "seed": 385742898,
+        "difficulty": "P1",
+        "parameters": {
+          "x1": 1,
+          "x2": 8,
+          "y1": -1,
+          "y2": 20
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "e62a59e0-845a-5a13-a5de-bd67dbbd240a",
+      "number": 23,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.system_statements"
+      ],
+      "answer_type": "TRUE_FALSE",
+      "statement": "Liczby x,y spełniają układ x+y=3, 2x+y=-8. Oceń stwierdzenia.\n1. x=-10.\n2. y=15.\nWpisz dwie litery w kolejności stwierdzeń: PP, PF, FP albo FF (P — prawda, F — fałsz).",
+      "answer": "FF",
+      "solution_steps": [
+        "Odejmowanie równań daje x=-8−(3)=-11.",
+        "Z pierwszego równania y=3−(-11)=14."
+      ],
+      "points": 1,
+      "scoring_rubric": [
+        {
+          "criterion": "Poprawna ocena obu stwierdzeń po rozwiązaniu układu.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 2,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "system_statements",
+        "seed": 246715677,
+        "difficulty": "P1",
+        "parameters": {
+          "sum": 3,
+          "weighted": -8,
+          "x_claim": -10,
+          "y_claim": 15
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "62d6b908-7e3c-5ec7-a097-1dc3e175fd39",
+      "number": 24,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.cone_volume"
+      ],
+      "answer_type": "CHOICE",
+      "statement": "Stożek ma promień podstawy 13 cm i wysokość 21 cm. Jego objętość wynosi Vπ cm³. Wskaż liczbę V.\nA. 1183\nB. 91\nC. 190\nD. 3549\nWybierz jedną odpowiedź. Wpisz tylko A, B, C albo D.",
+      "answer": "A",
+      "solution_steps": [
+        "Pole podstawy to π·13²=169π cm².",
+        "Objętość wynosi (1/3)·169π·21=1183π cm³, zatem V=1183."
+      ],
+      "points": 1,
+      "scoring_rubric": [
+        {
+          "criterion": "Obliczenie współczynnika przy π we wzorze na objętość stożka.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 2,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "cone_volume",
+        "seed": 883899198,
+        "difficulty": "P1",
+        "parameters": {
+          "radius": 13,
+          "height": 21,
+          "A_n": 1183,
+          "A_d": 1,
+          "B_n": 91,
+          "B_d": 1,
+          "C_n": 190,
+          "C_d": 1,
+          "D_n": 3549,
+          "D_d": 1
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "de5080b9-654d-5f51-afa9-38a2014912b3",
+      "number": 25,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.four_person_team"
+      ],
+      "answer_type": "OPEN",
+      "statement": "Z grupy 19 dziewcząt i 20 chłopców wybierana jest reprezentacja złożona z dwóch dziewcząt i dwóch chłopców. Kolejność wyboru nie ma znaczenia. Ile różnych reprezentacji można utworzyć?\nZapisz obliczenia i uzasadnienia.",
+      "answer": "32490",
+      "solution_steps": [
+        "Dwie dziewczyny można wybrać na 19·18/2=171 sposobów.",
+        "Dwóch chłopców można wybrać na 20·19/2=190 sposobów.",
+        "Łącznie otrzymujemy 171·190=32490 reprezentacji."
+      ],
+      "points": 3,
+      "scoring_rubric": [
+        {
+          "criterion": "Policzenie nieuporządkowanych par dziewcząt: 171.",
+          "points": 1
+        },
+        {
+          "criterion": "Policzenie nieuporządkowanych par chłopców: 190.",
+          "points": 1
+        },
+        {
+          "criterion": "Zastosowanie reguły mnożenia i wynik 32490.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 9,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "four_person_team",
+        "seed": 271482026,
+        "difficulty": "P1",
+        "parameters": {
+          "girls": 19,
+          "boys": 20
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "60ff9118-74bd-5c64-a383-e916e180b127",
+      "number": 26,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.function_linear_value"
+      ],
+      "answer_type": "CHOICE",
+      "statement": "Dana jest funkcja f(x)=4x + 0. Oblicz f(5).\nA. 4\nB. 21\nC. 9\nD. 20\nWybierz jedną odpowiedź. Wpisz tylko A, B, C albo D.",
+      "answer": "D",
+      "solution_steps": [
+        "Podstawiamy argument 5: f(5)=4·(5) + 0.",
+        "Wykonujemy mnożenie przed dodawaniem: f(5)=20."
+      ],
+      "points": 1,
+      "scoring_rubric": [
+        {
+          "criterion": "Poprawne podstawienie argumentu i obliczenie wartości funkcji.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 2,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "function_linear_value",
+        "seed": 638902525,
+        "difficulty": "P1",
+        "parameters": {
+          "slope": 4,
+          "intercept": 0,
+          "argument": 5,
+          "A_n": 4,
+          "A_d": 1,
+          "B_n": 21,
+          "B_d": 1,
+          "C_n": 9,
+          "C_d": 1,
+          "D_n": 20,
+          "D_d": 1
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "7f9ddf8d-d06e-5d39-9e49-4b8f4d5c3118",
+      "number": 27,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.urn_probability"
+      ],
+      "answer_type": "CHOICE",
+      "statement": "W nieprzezroczystym pudełku są 4 czerwonych i 18 niebieskich kul nierozróżnialnych dotykiem. Losujemy jedną kulę; każda jest jednakowo prawdopodobna. Jakie jest prawdopodobieństwo wylosowania czerwonej kuli?\nA. 9/11\nB. 2/11\nC. 1/22\nD. 2/9\nWybierz jedną odpowiedź. Wpisz tylko A, B, C albo D.",
+      "answer": "B",
+      "solution_steps": [
+        "Wszystkich jednakowo prawdopodobnych wyników jest 22, a sprzyjających 4.",
+        "P(czerwona)=4/22=2/11."
+      ],
+      "points": 1,
+      "scoring_rubric": [
+        {
+          "criterion": "Poprawne określenie ilorazu liczby wyników sprzyjających i wszystkich.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 2,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "urn_probability",
+        "seed": 91248992,
+        "difficulty": "P1",
+        "parameters": {
+          "red": 4,
+          "blue": 18,
+          "A_n": 9,
+          "A_d": 11,
+          "B_n": 2,
+          "B_d": 11,
+          "C_n": 1,
+          "C_d": 22,
+          "D_n": 2,
+          "D_d": 9
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "07e504bd-3762-5d12-ad4c-f75a419b3ab2",
+      "number": 28,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.urn_statements"
+      ],
+      "answer_type": "TRUE_FALSE",
+      "statement": "W pudełku są 8 czerwonych i 9 niebieskich kul. Losujemy kolejno dwie kule bez zwracania; za każdym razem wszystkie pozostałe kule mają jednakowe szanse. Oceń stwierdzenia.\n1. Prawdopodobieństwo czerwonej kuli w pierwszym losowaniu to 9/17.\n2. Prawdopodobieństwo dwóch czerwonych kul to 57/272.\nWpisz dwie litery w kolejności stwierdzeń: PP, PF, FP albo FF (P — prawda, F — fałsz).",
+      "answer": "FF",
+      "solution_steps": [
+        "W pierwszym losowaniu P(czerwona)=8/17.",
+        "Po czerwonej pozostaje 7 czerwonych z 16 kul. P(dwie czerwone)=(8/17)·(7/16)=7/34."
+      ],
+      "points": 1,
+      "scoring_rubric": [
+        {
+          "criterion": "Poprawna ocena obu stwierdzeń z uwzględnieniem losowania bez zwracania.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 2,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "urn_statements",
+        "seed": 602803682,
+        "difficulty": "P1",
+        "parameters": {
+          "red": 8,
+          "blue": 9,
+          "first_error": 1,
+          "both_error": 1
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "0e1c0a10-0ff5-5e11-9a34-0f5d2dae7492",
+      "number": 29,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.fence_optimization"
+      ],
+      "answer_type": "OPEN",
+      "statement": "Prostokątną działkę przy prostej ścianie ogrodzono z trzech pozostałych stron. Dostępne jest 128 m ogrodzenia; całość należy wykorzystać. Nie planuje się bramy. Jaką długość powinien mieć bok prostopadły do ściany, aby pole było największe? Podaj najpierw długość w metrach, a następnie największe pole w m².\nZapisz obliczenia i uzasadnienia.",
+      "answer": "32;2048",
+      "solution_steps": [
+        "Dwa boki prostopadłe mają długość x, a trzeci 128−2x, gdzie 0<x<64.",
+        "Pole P(x)=x(128−2x)=−2(x−32)²+2048.",
+        "Maksimum 2048 m² otrzymujemy dla x=32 m; trzeci bok ma 64 m."
+      ],
+      "points": 4,
+      "scoring_rubric": [
+        {
+          "criterion": "Zapisanie modelu P(x)=x(L−2x) oraz dziedziny 0<x<L/2.",
+          "points": 1
+        },
+        {
+          "criterion": "Wyznaczenie argumentu wierzchołka x=32.",
+          "points": 1
+        },
+        {
+          "criterion": "Uzasadnienie maksimum pola z ujemnego współczynnika kwadratowego i przynależności argumentu do dziedziny.",
+          "points": 1
+        },
+        {
+          "criterion": "Podanie długości 32 m oraz największego pola 2048 m².",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 12,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "fence_optimization",
+        "seed": 467176715,
+        "difficulty": "P1",
+        "parameters": {
+          "fence": 128
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v3",
+      "id": "52b50564-04fd-54d7-95c1-dd480111d4e0",
+      "number": 30,
+      "difficulty": "P1",
+      "skill_ids": [
+        "exam.median_statements"
+      ],
+      "answer_type": "TRUE_FALSE",
+      "statement": "Zarejestrowano pięć czasów oczekiwania (w minutach): 13, 21, 26, 34, 40. Oceń stwierdzenia.\n1. Mediana wynosi 27 min.\n2. Rozstęp wynosi 27 min.\nWpisz dwie litery w kolejności stwierdzeń: PP, PF, FP albo FF (P — prawda, F — fałsz).",
+      "answer": "FP",
+      "solution_steps": [
+        "W uporządkowanym zbiorze pięciu wyników mediana jest trzecia: 26 min.",
+        "Rozstęp wynosi 40−13=27 min."
+      ],
+      "points": 1,
+      "scoring_rubric": [
+        {
+          "criterion": "Poprawna ocena zarówno mediany, jak i rozstępu.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 2,
+      "assumptions": [],
+      "verification_spec": {
+        "kind": "EXAM",
+        "skill": "median_statements",
+        "seed": 868282879,
+        "difficulty": "P1",
+        "parameters": {
+          "v0": 13,
+          "v1": 21,
+          "v2": 26,
+          "v3": 34,
+          "v4": 40,
+          "median_claim": 27,
+          "range_claim": 27
+        }
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "exam-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    }
+  ]
+}

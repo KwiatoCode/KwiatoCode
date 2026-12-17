@@ -1,0 +1,19 @@
+.page { display: grid; gap: 1.5rem; }
+.heading { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; }
+.heading h1 { overflow-wrap: anywhere; }
+.heading p, .note { color: #546071; line-height: 1.65; }
+.scope, .skill { padding: 1.35rem; margin-top: 1rem; }
+.scope p { margin-bottom: 0; }
+.skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.skill h3 { margin-top: 0; }
+.skill h4 { margin-bottom: .4rem; }
+.result { display: block; margin: 1rem 0; font-size: 1.5rem; }
+.facts { display: grid; gap: .5rem; }
+.facts div { display: flex; justify-content: space-between; gap: 1rem; }
+.facts dd { margin: 0; font-weight: 700; }
+.empty { padding: 1rem; border-left: 3px solid #607185; background: #f4f7fa; line-height: 1.6; }
+.error { padding: 1rem; color: #921b28; border: 1px solid #e8b4bb; border-radius: .6rem; }
+.history { margin: 1rem 0 1.7rem; }
+.history > a { display: inline-block; margin: .7rem 0; }
+.pagination { display: flex; gap: 1rem; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+@media (max-width: 720px) { .skills { grid-template-columns: 1fr; } .heading button { width: 100%; } }

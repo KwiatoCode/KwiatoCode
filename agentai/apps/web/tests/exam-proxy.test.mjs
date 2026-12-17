@@ -1,0 +1,58 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync, mkdtempSync, writeFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { randomUUID } from "node:crypto";
+import { loadStage5 } from "./load-stage5.mjs";
+const { POST: preview } = await loadStage5("src/app/api/generation/preview/route.ts");
+const { GET: catalogueGet } = await loadStage5("src/app/api/generation/exam-catalogue/route.ts");
+const { GET: assessments } = await loadStage5("src/app/api/assessments/route.ts");
+const { GET: progress } = await loadStage5("src/app/api/students/[id]/progress/route.ts");
+const { isWorksheet } = await loadStage5("src/lib/generator-validate.ts");
+const { isMathReport } = await loadStage5("src/lib/validation-validate.ts");
+const { summarizeProgress } = await loadStage5("src/lib/progress-summary.ts");
+const { worksheetPayloadLimit } = await loadStage5("src/lib/worksheet-limits.ts");
+const worksheet = JSON.parse(readFileSync("tests/fixtures/exam-worksheet.json","utf8"));
+const report = JSON.parse(readFileSync("tests/fixtures/exam-report.json","utf8"));
+const empty = JSON.parse(readFileSync("tests/fixtures/progress-empty.json","utf8"));
+const studentId=empty.student.id, materialId=randomUUID();
+const directory=mkdtempSync(join(tmpdir(),"agentai-exam-proxy-"));
+writeFileSync(join(directory,"token"),"6".repeat(64));
+const previous={...process.env},previousFetch=globalThis.fetch;
+Object.assign(process.env,{AGENTAI_LOCAL_TUTOR_MODE:"1",AGENTAI_INTERNAL_TOKEN_FILE:join(directory,"token"),AGENTAI_CONTAINER_MODE:"1",AGENTAI_API_ORIGIN:"http://api:8000"});
+test.after(()=>{globalThis.fetch=previousFetch;for(const key of Object.keys(process.env))if(!(key in previous))delete process.env[key];Object.assign(process.env,previous);rmSync(directory,{recursive:true});});
+const origin="http://127.0.0.1:3000";
+const request=(path,body)=>new Request(origin+path,{method:body?"POST":"GET",headers:{host:"127.0.0.1:3000",origin,"content-type":"application/json"},body:body?JSON.stringify(body):undefined});
+const reply=data=>Response.json(data,{headers:{"x-agentai-service":"agentai-api"}});
+test("Python exam fixture passes exact TypeScript worksheet and mathematical report hashes within existing transport cap",async()=>{
+  assert.equal(worksheet.questions.length,30);assert.equal(isWorksheet(worksheet,worksheet.parameters),true);
+  assert.equal(await isMathReport(report,worksheet),true);assert.equal(report.status,"VERIFIED");
+  assert(Buffer.byteLength(JSON.stringify(worksheet))<worksheetPayloadLimit);
+  assert.deepEqual([...new Set(worksheet.questions.map(q=>q.answer_type))].sort(),["CHOICE","OPEN","TRUE_FALSE"]);
+  globalThis.fetch=async(url,options)=>{assert.equal(url,"http://api:8000/generation/preview");assert.equal(options.headers["X-AgentAI-Internal"],"6".repeat(64));assert.deepEqual(JSON.parse(options.body),worksheet.parameters);return reply(worksheet);};
+  const response=await preview(request("/api/generation/preview",worksheet.parameters));assert.equal(response.status,200);assert.deepEqual(await response.json(),worksheet);
+});
+test("exam preview refuses a different mode, wrong count and oversized service responses",async()=>{
+  globalThis.fetch=async()=>reply({...worksheet,provider:"curriculum"});assert.equal((await preview(request("/api/generation/preview",worksheet.parameters))).status,502);
+  globalThis.fetch=async()=>reply({...worksheet,questions:worksheet.questions.slice(1)});assert.equal((await preview(request("/api/generation/preview",worksheet.parameters))).status,502);
+  globalThis.fetch=async()=>reply({padding:"x".repeat(worksheetPayloadLimit+1)});assert.equal((await preview(request("/api/generation/preview",worksheet.parameters))).status,503);
+});
+test("exam catalogue proxy authenticates internal request and rejects cross-site or leaked fields",async()=>{
+  const catalogue={version:"exam-v1",scope:"EXAM_PRACTICE",areas:[{id:"I",title:"Liczby"}],skills:[{id:worksheet.questions[0].verification_spec.skill,area_id:"I",title:"Przykład",max_count:30,format:"CHOICE"}],limitations:["Autorskie zadania."]};
+  let calls=0;globalThis.fetch=async(url,options)=>{calls++;assert.equal(url,"http://api:8000/generation/exam-catalogue");assert.equal(options.headers["X-AgentAI-Internal"],"6".repeat(64));return reply(catalogue);};
+  const response=await catalogueGet(request("/api/generation/exam-catalogue"));assert.equal(response.status,200);assert.deepEqual(await response.json(),catalogue);
+  const blocked=new Request(origin+"/api/generation/exam-catalogue",{headers:{host:"127.0.0.1:3000","sec-fetch-site":"cross-site"}});
+  assert.equal((await catalogueGet(blocked)).status,403);assert.equal((await catalogueGet(request("/api/generation/exam-catalogue?owner=other"))).status,400);assert.equal(calls,1);
+  globalThis.fetch=async()=>reply({...catalogue,answer_key:"PRIVATE-KEY"});const invalid=await catalogueGet(request("/api/generation/exam-catalogue"));assert.equal(invalid.status,502);assert.doesNotMatch(await invalid.text(),/PRIVATE-KEY/);
+});
+const items=worksheet.questions.map(q=>({question_id:q.id,number:q.number,statement:q.statement,expected_answer:q.answer,skill_id:q.skill_ids[0],answer:"🧮".repeat(300),assistance:"UNKNOWN",seconds:86400,error_kind:"UNKNOWN",grade:"UNRECOGNIZED"}));
+const skills=[...new Set(items.map(item=>item.skill_id))].sort().map(skill_id=>({skill_id,total:items.filter(item=>item.skill_id===skill_id).length,correct:0,incorrect:0,unanswered:0,unrecognized:items.filter(item=>item.skill_id===skill_id).length,independent_correct:0}));
+const records=Array.from({length:50},()=>({id:randomUUID(),student_id:studentId,material_id:materialId,created_at:empty.generated_at,material_title:"Syntetyczne zadania egzaminacyjne",student_pseudonym:empty.student.pseudonym,report:{evaluator_version:"exam-answers-v1",items,skills}}));
+test("maximum exam assessment page and fifty-record history retain all thirty-task results",async()=>{
+  const page={items:records.slice(0,10),total:50,offset:0,limit:10};assert(Buffer.byteLength(JSON.stringify(page))<3*1024*1024);
+  globalThis.fetch=async()=>reply(page);const pageResponse=await assessments(request(`/api/assessments?material_id=${materialId}&offset=0`));assert.equal(pageResponse.status,200);assert.deepEqual(await pageResponse.json(),page);
+  const data={...empty,assessments:records,has_older_records:true,skills:summarizeProgress(records)};assert(Buffer.byteLength(JSON.stringify(data))<12*1024*1024);
+  assert.equal(data.skills.reduce((sum,skill)=>sum+skill.total,0),1500);assert.equal(data.skills.reduce((sum,skill)=>sum+(skill.seconds_total??0),0),129600000);
+  globalThis.fetch=async()=>reply(data);const response=await progress(request(`/api/students/${studentId}/progress`),{params:Promise.resolve({id:studentId})});assert.equal(response.status,200);assert.deepEqual(await response.json(),data);
+});

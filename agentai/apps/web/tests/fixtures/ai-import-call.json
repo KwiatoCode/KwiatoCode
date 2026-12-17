@@ -1,0 +1,24 @@
+{
+  "request_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+  "model": "test-model",
+  "difficulty": "P1",
+  "state": "COMPLETE",
+  "created_at": "2026-09-17T12:00:00Z",
+  "reserved_grosz": 4,
+  "counted_grosz": 1,
+  "input_tokens": 185,
+  "output_tokens": 27,
+  "error_code": null,
+  "result": {
+    "statement": "-3x − 2 = 0",
+    "model_answer": "x = -2/3",
+    "calculated_answer": "x = -2/3",
+    "math_status": "VERIFIED",
+    "checks": [
+      "Współczynniki i poziom: OK",
+      "Dziedzina: liczby rzeczywiste; a ≠ 0",
+      "Dokładny wynik i podstawienie: OK"
+    ],
+    "scope": "COEFFICIENTS_AND_ANSWER_ONLY"
+  }
+}

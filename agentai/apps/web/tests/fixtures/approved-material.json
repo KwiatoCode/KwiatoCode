@@ -1,0 +1,476 @@
+{
+  "id": "aec445c4-c123-423f-8f38-364ff6be27d3",
+  "title": "Zażółć — szkic TEST",
+  "status": "READY",
+  "created_at": "2026-09-16T18:00:00Z",
+  "validation_status": "VERIFIED",
+  "question_count": 5,
+  "content": {
+    "schema_version": "material-v1",
+    "worksheet": {
+      "schema_version": "worksheet-v1",
+      "template_version": "linear-v1",
+      "provider": "mock",
+      "status": "REQUIRES_REVIEW",
+      "title": "Równania liniowe — karta pracy (szkic)",
+      "parameters": {
+        "topic": "LINEAR_EQUATIONS",
+        "kind": "WORKSHEET",
+        "difficulty": "P1",
+        "count": 5,
+        "duration_minutes": 15,
+        "seed": 2027
+      },
+      "total_points": 10,
+      "estimated_minutes": 15,
+      "questions": [
+        {
+          "schema_version": "question-v1",
+          "id": "60c67ff3-e84c-5d5d-9198-6657a244b580",
+          "number": 1,
+          "difficulty": "P1",
+          "skill_ids": [
+            "linear-equations.two-step"
+          ],
+          "answer_type": "SHORT",
+          "statement": "Rozwiąż równanie: 3x + 3 = 33.",
+          "answer": "x = 10",
+          "solution_steps": [
+            "Od obu stron odejmij 3.",
+            "3x = 33 − 3 = 30",
+            "Podziel obie strony przez 3.",
+            "x = (30) : (3) = 10"
+          ],
+          "points": 2,
+          "scoring_rubric": [
+            {
+              "criterion": "Poprawne przekształcenie równania.",
+              "points": 1
+            },
+            {
+              "criterion": "Poprawne wyznaczenie x.",
+              "points": 1
+            }
+          ],
+          "estimated_minutes": 3,
+          "assumptions": [
+            "x ∈ ℝ"
+          ],
+          "verification_spec": {
+            "kind": "LINEAR_EQUATION",
+            "variable": "x",
+            "domain": "REAL",
+            "a": 3,
+            "b": 3,
+            "c": 33
+          },
+          "source_kind": "ORIGINAL",
+          "source_refs": [],
+          "template_version": "linear-v1",
+          "validator_status": "REQUIRES_REVIEW",
+          "validator_version": null,
+          "review_reason": "NOT_YET_VALIDATED"
+        },
+        {
+          "schema_version": "question-v1",
+          "id": "0e7c7502-efba-5136-90f3-5679c3339c65",
+          "number": 2,
+          "difficulty": "P1",
+          "skill_ids": [
+            "linear-equations.two-step"
+          ],
+          "answer_type": "SHORT",
+          "statement": "Rozwiąż równanie: −3x − 6 = −30.",
+          "answer": "x = 8",
+          "solution_steps": [
+            "Do obu stron dodaj 6.",
+            "−3x = −30 + 6 = −24",
+            "Podziel obie strony przez −3.",
+            "x = (−24) : (−3) = 8"
+          ],
+          "points": 2,
+          "scoring_rubric": [
+            {
+              "criterion": "Poprawne przekształcenie równania.",
+              "points": 1
+            },
+            {
+              "criterion": "Poprawne wyznaczenie x.",
+              "points": 1
+            }
+          ],
+          "estimated_minutes": 3,
+          "assumptions": [
+            "x ∈ ℝ"
+          ],
+          "verification_spec": {
+            "kind": "LINEAR_EQUATION",
+            "variable": "x",
+            "domain": "REAL",
+            "a": -3,
+            "b": -6,
+            "c": -30
+          },
+          "source_kind": "ORIGINAL",
+          "source_refs": [],
+          "template_version": "linear-v1",
+          "validator_status": "REQUIRES_REVIEW",
+          "validator_version": null,
+          "review_reason": "NOT_YET_VALIDATED"
+        },
+        {
+          "schema_version": "question-v1",
+          "id": "e5f1ef97-db22-517c-aced-d7a2db48c2cb",
+          "number": 3,
+          "difficulty": "P1",
+          "skill_ids": [
+            "linear-equations.two-step"
+          ],
+          "answer_type": "SHORT",
+          "statement": "Rozwiąż równanie: 9x − 5 = 76.",
+          "answer": "x = 9",
+          "solution_steps": [
+            "Do obu stron dodaj 5.",
+            "9x = 76 + 5 = 81",
+            "Podziel obie strony przez 9.",
+            "x = (81) : (9) = 9"
+          ],
+          "points": 2,
+          "scoring_rubric": [
+            {
+              "criterion": "Poprawne przekształcenie równania.",
+              "points": 1
+            },
+            {
+              "criterion": "Poprawne wyznaczenie x.",
+              "points": 1
+            }
+          ],
+          "estimated_minutes": 3,
+          "assumptions": [
+            "x ∈ ℝ"
+          ],
+          "verification_spec": {
+            "kind": "LINEAR_EQUATION",
+            "variable": "x",
+            "domain": "REAL",
+            "a": 9,
+            "b": -5,
+            "c": 76
+          },
+          "source_kind": "ORIGINAL",
+          "source_refs": [],
+          "template_version": "linear-v1",
+          "validator_status": "REQUIRES_REVIEW",
+          "validator_version": null,
+          "review_reason": "NOT_YET_VALIDATED"
+        },
+        {
+          "schema_version": "question-v1",
+          "id": "e9202124-f312-5188-9b98-b64511e692c3",
+          "number": 4,
+          "difficulty": "P1",
+          "skill_ids": [
+            "linear-equations.two-step"
+          ],
+          "answer_type": "SHORT",
+          "statement": "Rozwiąż równanie: −9x − 1 = 62.",
+          "answer": "x = −7",
+          "solution_steps": [
+            "Do obu stron dodaj 1.",
+            "−9x = 62 + 1 = 63",
+            "Podziel obie strony przez −9.",
+            "x = (63) : (−9) = −7"
+          ],
+          "points": 2,
+          "scoring_rubric": [
+            {
+              "criterion": "Poprawne przekształcenie równania.",
+              "points": 1
+            },
+            {
+              "criterion": "Poprawne wyznaczenie x.",
+              "points": 1
+            }
+          ],
+          "estimated_minutes": 3,
+          "assumptions": [
+            "x ∈ ℝ"
+          ],
+          "verification_spec": {
+            "kind": "LINEAR_EQUATION",
+            "variable": "x",
+            "domain": "REAL",
+            "a": -9,
+            "b": -1,
+            "c": 62
+          },
+          "source_kind": "ORIGINAL",
+          "source_refs": [],
+          "template_version": "linear-v1",
+          "validator_status": "REQUIRES_REVIEW",
+          "validator_version": null,
+          "review_reason": "NOT_YET_VALIDATED"
+        },
+        {
+          "schema_version": "question-v1",
+          "id": "ba0558ae-2ef2-50c6-8e37-0d9c3bab747a",
+          "number": 5,
+          "difficulty": "P1",
+          "skill_ids": [
+            "linear-equations.two-step"
+          ],
+          "answer_type": "SHORT",
+          "statement": "Rozwiąż równanie: −3x + 5 = 11.",
+          "answer": "x = −2",
+          "solution_steps": [
+            "Od obu stron odejmij 5.",
+            "−3x = 11 − 5 = 6",
+            "Podziel obie strony przez −3.",
+            "x = (6) : (−3) = −2"
+          ],
+          "points": 2,
+          "scoring_rubric": [
+            {
+              "criterion": "Poprawne przekształcenie równania.",
+              "points": 1
+            },
+            {
+              "criterion": "Poprawne wyznaczenie x.",
+              "points": 1
+            }
+          ],
+          "estimated_minutes": 3,
+          "assumptions": [
+            "x ∈ ℝ"
+          ],
+          "verification_spec": {
+            "kind": "LINEAR_EQUATION",
+            "variable": "x",
+            "domain": "REAL",
+            "a": -3,
+            "b": 5,
+            "c": 11
+          },
+          "source_kind": "ORIGINAL",
+          "source_refs": [],
+          "template_version": "linear-v1",
+          "validator_status": "REQUIRES_REVIEW",
+          "validator_version": null,
+          "review_reason": "NOT_YET_VALIDATED"
+        }
+      ]
+    },
+    "report": {
+      "schema_version": "math-report-v1",
+      "validator_version": "linear-check-v1",
+      "worksheet_hash": "9edd1028264454e75fb7e80b038eeeb623b1ef2f1c17aa330f6d263e57294454",
+      "status": "VERIFIED",
+      "approval_status": "UNAPPROVED",
+      "results": [
+        {
+          "question_id": "60c67ff3-e84c-5d5d-9198-6657a244b580",
+          "number": 1,
+          "content_hash": "79ea40dfb92e6951a7f85c3de40b1643d71185decfd4ef4fbf3a6511a1030cc8",
+          "status": "VERIFIED",
+          "computed_answer": "x = 10",
+          "checks": [
+            {
+              "code": "STATEMENT",
+              "status": "PASSED",
+              "detail": "Odczytano równanie z treści; współczynniki są spójne."
+            },
+            {
+              "code": "DOMAIN",
+              "status": "PASSED",
+              "detail": "Dziedzina rzeczywista; niezerowy współczynnik daje jedno rozwiązanie."
+            },
+            {
+              "code": "ANSWER",
+              "status": "PASSED",
+              "detail": "Niezależne rozwiązanie zgadza się z odpowiedzią."
+            },
+            {
+              "code": "SUBSTITUTION",
+              "status": "PASSED",
+              "detail": "Podstawienie odpowiedzi daje dokładną równość obu stron."
+            },
+            {
+              "code": "STEPS",
+              "status": "PASSED",
+              "detail": "Działania, znaki i wszystkie równości w krokach są poprawne."
+            },
+            {
+              "code": "RUBRIC",
+              "status": "PASSED",
+              "detail": "Kryteria i suma punktów odpowiadają szablonowi (nie ocenie CKE)."
+            }
+          ]
+        },
+        {
+          "question_id": "0e7c7502-efba-5136-90f3-5679c3339c65",
+          "number": 2,
+          "content_hash": "51eeb52b7faf3302b6e9665aff4bc543aff2e14eb2c3806a2037cae4dc2bc33c",
+          "status": "VERIFIED",
+          "computed_answer": "x = 8",
+          "checks": [
+            {
+              "code": "STATEMENT",
+              "status": "PASSED",
+              "detail": "Odczytano równanie z treści; współczynniki są spójne."
+            },
+            {
+              "code": "DOMAIN",
+              "status": "PASSED",
+              "detail": "Dziedzina rzeczywista; niezerowy współczynnik daje jedno rozwiązanie."
+            },
+            {
+              "code": "ANSWER",
+              "status": "PASSED",
+              "detail": "Niezależne rozwiązanie zgadza się z odpowiedzią."
+            },
+            {
+              "code": "SUBSTITUTION",
+              "status": "PASSED",
+              "detail": "Podstawienie odpowiedzi daje dokładną równość obu stron."
+            },
+            {
+              "code": "STEPS",
+              "status": "PASSED",
+              "detail": "Działania, znaki i wszystkie równości w krokach są poprawne."
+            },
+            {
+              "code": "RUBRIC",
+              "status": "PASSED",
+              "detail": "Kryteria i suma punktów odpowiadają szablonowi (nie ocenie CKE)."
+            }
+          ]
+        },
+        {
+          "question_id": "e5f1ef97-db22-517c-aced-d7a2db48c2cb",
+          "number": 3,
+          "content_hash": "850bac74c2b976d32dea9c408ffbc8818e9561618e1c7b6e207637e370ebbae9",
+          "status": "VERIFIED",
+          "computed_answer": "x = 9",
+          "checks": [
+            {
+              "code": "STATEMENT",
+              "status": "PASSED",
+              "detail": "Odczytano równanie z treści; współczynniki są spójne."
+            },
+            {
+              "code": "DOMAIN",
+              "status": "PASSED",
+              "detail": "Dziedzina rzeczywista; niezerowy współczynnik daje jedno rozwiązanie."
+            },
+            {
+              "code": "ANSWER",
+              "status": "PASSED",
+              "detail": "Niezależne rozwiązanie zgadza się z odpowiedzią."
+            },
+            {
+              "code": "SUBSTITUTION",
+              "status": "PASSED",
+              "detail": "Podstawienie odpowiedzi daje dokładną równość obu stron."
+            },
+            {
+              "code": "STEPS",
+              "status": "PASSED",
+              "detail": "Działania, znaki i wszystkie równości w krokach są poprawne."
+            },
+            {
+              "code": "RUBRIC",
+              "status": "PASSED",
+              "detail": "Kryteria i suma punktów odpowiadają szablonowi (nie ocenie CKE)."
+            }
+          ]
+        },
+        {
+          "question_id": "e9202124-f312-5188-9b98-b64511e692c3",
+          "number": 4,
+          "content_hash": "938affec5a48d0ed44f182b75bdcc3f018b013316be5b046930c7b67e49956a0",
+          "status": "VERIFIED",
+          "computed_answer": "x = −7",
+          "checks": [
+            {
+              "code": "STATEMENT",
+              "status": "PASSED",
+              "detail": "Odczytano równanie z treści; współczynniki są spójne."
+            },
+            {
+              "code": "DOMAIN",
+              "status": "PASSED",
+              "detail": "Dziedzina rzeczywista; niezerowy współczynnik daje jedno rozwiązanie."
+            },
+            {
+              "code": "ANSWER",
+              "status": "PASSED",
+              "detail": "Niezależne rozwiązanie zgadza się z odpowiedzią."
+            },
+            {
+              "code": "SUBSTITUTION",
+              "status": "PASSED",
+              "detail": "Podstawienie odpowiedzi daje dokładną równość obu stron."
+            },
+            {
+              "code": "STEPS",
+              "status": "PASSED",
+              "detail": "Działania, znaki i wszystkie równości w krokach są poprawne."
+            },
+            {
+              "code": "RUBRIC",
+              "status": "PASSED",
+              "detail": "Kryteria i suma punktów odpowiadają szablonowi (nie ocenie CKE)."
+            }
+          ]
+        },
+        {
+          "question_id": "ba0558ae-2ef2-50c6-8e37-0d9c3bab747a",
+          "number": 5,
+          "content_hash": "7bcd50af2462ec0c6f63b91e12f5cf02d5e60d48d5b1e9633ec5797c4a315ce7",
+          "status": "VERIFIED",
+          "computed_answer": "x = −2",
+          "checks": [
+            {
+              "code": "STATEMENT",
+              "status": "PASSED",
+              "detail": "Odczytano równanie z treści; współczynniki są spójne."
+            },
+            {
+              "code": "DOMAIN",
+              "status": "PASSED",
+              "detail": "Dziedzina rzeczywista; niezerowy współczynnik daje jedno rozwiązanie."
+            },
+            {
+              "code": "ANSWER",
+              "status": "PASSED",
+              "detail": "Niezależne rozwiązanie zgadza się z odpowiedzią."
+            },
+            {
+              "code": "SUBSTITUTION",
+              "status": "PASSED",
+              "detail": "Podstawienie odpowiedzi daje dokładną równość obu stron."
+            },
+            {
+              "code": "STEPS",
+              "status": "PASSED",
+              "detail": "Działania, znaki i wszystkie równości w krokach są poprawne."
+            },
+            {
+              "code": "RUBRIC",
+              "status": "PASSED",
+              "detail": "Kryteria i suma punktów odpowiadają szablonowi (nie ocenie CKE)."
+            }
+          ]
+        }
+      ]
+    },
+    "approval": {
+      "schema_version": "approval-v1",
+      "status": "APPROVED",
+      "reviewer": "LOCAL_TUTOR",
+      "approved_at": "2026-09-16T20:00:00Z",
+      "content_hash": "718285402ca51324005e5813c8797920170ffe7fa1aa3f99c43994737eb76e9e"
+    }
+  }
+}

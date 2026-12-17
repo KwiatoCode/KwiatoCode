@@ -1,0 +1,627 @@
+{
+  "AssessmentCreate": {
+    "$defs": {
+      "StudentAnswer": {
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "maxLength": 300,
+            "title": "Answer",
+            "type": "string"
+          },
+          "assistance": {
+            "enum": [
+              "UNKNOWN",
+              "INDEPENDENT",
+              "HINT",
+              "GUIDED"
+            ],
+            "title": "Assistance",
+            "type": "string"
+          },
+          "error_kind": {
+            "enum": [
+              "UNKNOWN",
+              "KNOWLEDGE",
+              "CALCULATION",
+              "INTERPRETATION",
+              "METHOD",
+              "INATTENTION",
+              "TIME"
+            ],
+            "title": "Error Kind",
+            "type": "string"
+          },
+          "question_id": {
+            "maxLength": 300,
+            "minLength": 1,
+            "title": "Question Id",
+            "type": "string"
+          },
+          "seconds": {
+            "anyOf": [
+              {
+                "maximum": 86400,
+                "minimum": 0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Seconds"
+          }
+        },
+        "required": [
+          "question_id",
+          "answer",
+          "assistance",
+          "seconds",
+          "error_kind"
+        ],
+        "title": "StudentAnswer",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "answers": {
+        "items": {
+          "$ref": "#/$defs/StudentAnswer"
+        },
+        "maxItems": 30,
+        "minItems": 1,
+        "title": "Answers",
+        "type": "array"
+      },
+      "confirmed": {
+        "const": true,
+        "title": "Confirmed",
+        "type": "boolean"
+      },
+      "expected_hash": {
+        "pattern": "^[a-f0-9]{64}$",
+        "title": "Expected Hash",
+        "type": "string"
+      },
+      "material_id": {
+        "format": "uuid",
+        "title": "Material Id",
+        "type": "string"
+      },
+      "request_id": {
+        "format": "uuid",
+        "title": "Request Id",
+        "type": "string"
+      },
+      "student_id": {
+        "format": "uuid",
+        "title": "Student Id",
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "material_id",
+      "student_id",
+      "expected_hash",
+      "confirmed",
+      "answers"
+    ],
+    "title": "AssessmentCreate",
+    "type": "object"
+  },
+  "AssessmentPage": {
+    "$defs": {
+      "AnswerReport": {
+        "additionalProperties": false,
+        "properties": {
+          "evaluator_version": {
+            "enum": [
+              "linear-answers-v1",
+              "curriculum-answers-v1",
+              "exam-answers-v1"
+            ],
+            "title": "Evaluator Version",
+            "type": "string"
+          },
+          "items": {
+            "items": {
+              "$ref": "#/$defs/GradedAnswer"
+            },
+            "maxItems": 30,
+            "minItems": 1,
+            "title": "Items",
+            "type": "array"
+          },
+          "skills": {
+            "items": {
+              "$ref": "#/$defs/SkillResult"
+            },
+            "maxItems": 30,
+            "minItems": 1,
+            "title": "Skills",
+            "type": "array"
+          }
+        },
+        "required": [
+          "evaluator_version",
+          "items",
+          "skills"
+        ],
+        "title": "AnswerReport",
+        "type": "object"
+      },
+      "AssessmentRead": {
+        "additionalProperties": false,
+        "properties": {
+          "created_at": {
+            "format": "date-time",
+            "title": "Created At",
+            "type": "string"
+          },
+          "id": {
+            "format": "uuid",
+            "title": "Id",
+            "type": "string"
+          },
+          "material_id": {
+            "format": "uuid",
+            "title": "Material Id",
+            "type": "string"
+          },
+          "material_title": {
+            "title": "Material Title",
+            "type": "string"
+          },
+          "report": {
+            "$ref": "#/$defs/AnswerReport"
+          },
+          "student_id": {
+            "format": "uuid",
+            "title": "Student Id",
+            "type": "string"
+          },
+          "student_pseudonym": {
+            "title": "Student Pseudonym",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "material_id",
+          "student_id",
+          "created_at",
+          "material_title",
+          "student_pseudonym",
+          "report"
+        ],
+        "title": "AssessmentRead",
+        "type": "object"
+      },
+      "GradedAnswer": {
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "maxLength": 300,
+            "title": "Answer",
+            "type": "string"
+          },
+          "assistance": {
+            "enum": [
+              "UNKNOWN",
+              "INDEPENDENT",
+              "HINT",
+              "GUIDED"
+            ],
+            "title": "Assistance",
+            "type": "string"
+          },
+          "error_kind": {
+            "enum": [
+              "UNKNOWN",
+              "KNOWLEDGE",
+              "CALCULATION",
+              "INTERPRETATION",
+              "METHOD",
+              "INATTENTION",
+              "TIME"
+            ],
+            "title": "Error Kind",
+            "type": "string"
+          },
+          "expected_answer": {
+            "title": "Expected Answer",
+            "type": "string"
+          },
+          "grade": {
+            "enum": [
+              "CORRECT",
+              "INCORRECT",
+              "UNANSWERED",
+              "UNRECOGNIZED"
+            ],
+            "title": "Grade",
+            "type": "string"
+          },
+          "number": {
+            "maximum": 30,
+            "minimum": 1,
+            "title": "Number",
+            "type": "integer"
+          },
+          "question_id": {
+            "maxLength": 300,
+            "minLength": 1,
+            "title": "Question Id",
+            "type": "string"
+          },
+          "seconds": {
+            "anyOf": [
+              {
+                "maximum": 86400,
+                "minimum": 0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Seconds"
+          },
+          "skill_id": {
+            "title": "Skill Id",
+            "type": "string"
+          },
+          "statement": {
+            "title": "Statement",
+            "type": "string"
+          }
+        },
+        "required": [
+          "question_id",
+          "answer",
+          "assistance",
+          "seconds",
+          "error_kind",
+          "number",
+          "statement",
+          "expected_answer",
+          "skill_id",
+          "grade"
+        ],
+        "title": "GradedAnswer",
+        "type": "object"
+      },
+      "SkillResult": {
+        "additionalProperties": false,
+        "properties": {
+          "correct": {
+            "maximum": 30,
+            "minimum": 0,
+            "title": "Correct",
+            "type": "integer"
+          },
+          "incorrect": {
+            "maximum": 30,
+            "minimum": 0,
+            "title": "Incorrect",
+            "type": "integer"
+          },
+          "independent_correct": {
+            "maximum": 30,
+            "minimum": 0,
+            "title": "Independent Correct",
+            "type": "integer"
+          },
+          "skill_id": {
+            "title": "Skill Id",
+            "type": "string"
+          },
+          "total": {
+            "maximum": 30,
+            "minimum": 1,
+            "title": "Total",
+            "type": "integer"
+          },
+          "unanswered": {
+            "maximum": 30,
+            "minimum": 0,
+            "title": "Unanswered",
+            "type": "integer"
+          },
+          "unrecognized": {
+            "maximum": 30,
+            "minimum": 0,
+            "title": "Unrecognized",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "skill_id",
+          "total",
+          "correct",
+          "incorrect",
+          "unanswered",
+          "unrecognized",
+          "independent_correct"
+        ],
+        "title": "SkillResult",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "items": {
+        "items": {
+          "$ref": "#/$defs/AssessmentRead"
+        },
+        "maxItems": 10,
+        "title": "Items",
+        "type": "array"
+      },
+      "limit": {
+        "const": 10,
+        "title": "Limit",
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 1000000,
+        "minimum": 0,
+        "title": "Offset",
+        "type": "integer"
+      },
+      "total": {
+        "minimum": 0,
+        "title": "Total",
+        "type": "integer"
+      }
+    },
+    "required": [
+      "items",
+      "total",
+      "offset",
+      "limit"
+    ],
+    "title": "AssessmentPage",
+    "type": "object"
+  },
+  "AssessmentRead": {
+    "$defs": {
+      "AnswerReport": {
+        "additionalProperties": false,
+        "properties": {
+          "evaluator_version": {
+            "enum": [
+              "linear-answers-v1",
+              "curriculum-answers-v1",
+              "exam-answers-v1"
+            ],
+            "title": "Evaluator Version",
+            "type": "string"
+          },
+          "items": {
+            "items": {
+              "$ref": "#/$defs/GradedAnswer"
+            },
+            "maxItems": 30,
+            "minItems": 1,
+            "title": "Items",
+            "type": "array"
+          },
+          "skills": {
+            "items": {
+              "$ref": "#/$defs/SkillResult"
+            },
+            "maxItems": 30,
+            "minItems": 1,
+            "title": "Skills",
+            "type": "array"
+          }
+        },
+        "required": [
+          "evaluator_version",
+          "items",
+          "skills"
+        ],
+        "title": "AnswerReport",
+        "type": "object"
+      },
+      "GradedAnswer": {
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "maxLength": 300,
+            "title": "Answer",
+            "type": "string"
+          },
+          "assistance": {
+            "enum": [
+              "UNKNOWN",
+              "INDEPENDENT",
+              "HINT",
+              "GUIDED"
+            ],
+            "title": "Assistance",
+            "type": "string"
+          },
+          "error_kind": {
+            "enum": [
+              "UNKNOWN",
+              "KNOWLEDGE",
+              "CALCULATION",
+              "INTERPRETATION",
+              "METHOD",
+              "INATTENTION",
+              "TIME"
+            ],
+            "title": "Error Kind",
+            "type": "string"
+          },
+          "expected_answer": {
+            "title": "Expected Answer",
+            "type": "string"
+          },
+          "grade": {
+            "enum": [
+              "CORRECT",
+              "INCORRECT",
+              "UNANSWERED",
+              "UNRECOGNIZED"
+            ],
+            "title": "Grade",
+            "type": "string"
+          },
+          "number": {
+            "maximum": 30,
+            "minimum": 1,
+            "title": "Number",
+            "type": "integer"
+          },
+          "question_id": {
+            "maxLength": 300,
+            "minLength": 1,
+            "title": "Question Id",
+            "type": "string"
+          },
+          "seconds": {
+            "anyOf": [
+              {
+                "maximum": 86400,
+                "minimum": 0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Seconds"
+          },
+          "skill_id": {
+            "title": "Skill Id",
+            "type": "string"
+          },
+          "statement": {
+            "title": "Statement",
+            "type": "string"
+          }
+        },
+        "required": [
+          "question_id",
+          "answer",
+          "assistance",
+          "seconds",
+          "error_kind",
+          "number",
+          "statement",
+          "expected_answer",
+          "skill_id",
+          "grade"
+        ],
+        "title": "GradedAnswer",
+        "type": "object"
+      },
+      "SkillResult": {
+        "additionalProperties": false,
+        "properties": {
+          "correct": {
+            "maximum": 30,
+            "minimum": 0,
+            "title": "Correct",
+            "type": "integer"
+          },
+          "incorrect": {
+            "maximum": 30,
+            "minimum": 0,
+            "title": "Incorrect",
+            "type": "integer"
+          },
+          "independent_correct": {
+            "maximum": 30,
+            "minimum": 0,
+            "title": "Independent Correct",
+            "type": "integer"
+          },
+          "skill_id": {
+            "title": "Skill Id",
+            "type": "string"
+          },
+          "total": {
+            "maximum": 30,
+            "minimum": 1,
+            "title": "Total",
+            "type": "integer"
+          },
+          "unanswered": {
+            "maximum": 30,
+            "minimum": 0,
+            "title": "Unanswered",
+            "type": "integer"
+          },
+          "unrecognized": {
+            "maximum": 30,
+            "minimum": 0,
+            "title": "Unrecognized",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "skill_id",
+          "total",
+          "correct",
+          "incorrect",
+          "unanswered",
+          "unrecognized",
+          "independent_correct"
+        ],
+        "title": "SkillResult",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "created_at": {
+        "format": "date-time",
+        "title": "Created At",
+        "type": "string"
+      },
+      "id": {
+        "format": "uuid",
+        "title": "Id",
+        "type": "string"
+      },
+      "material_id": {
+        "format": "uuid",
+        "title": "Material Id",
+        "type": "string"
+      },
+      "material_title": {
+        "title": "Material Title",
+        "type": "string"
+      },
+      "report": {
+        "$ref": "#/$defs/AnswerReport"
+      },
+      "student_id": {
+        "format": "uuid",
+        "title": "Student Id",
+        "type": "string"
+      },
+      "student_pseudonym": {
+        "title": "Student Pseudonym",
+        "type": "string"
+      }
+    },
+    "required": [
+      "id",
+      "material_id",
+      "student_id",
+      "created_at",
+      "material_title",
+      "student_pseudonym",
+      "report"
+    ],
+    "title": "AssessmentRead",
+    "type": "object"
+  }
+}

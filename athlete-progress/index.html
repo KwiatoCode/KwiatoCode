@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Athlete Progress">
+<meta name="description" content="Testy sprawnościowe, wyniki i analiza postępów zawodników.">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./assets/icon-192.png">
+<link rel="stylesheet" href="./dist/style.css?v=1.1.0">
+<title>Athlete Progress – Panel trenera</title>
+</head>
+<body>
+<div id="root"><div style="padding:32px;font:18px system-ui;color:#102b4e">Ładowanie Athlete Progress…</div></div>
+<section id="startup-error" hidden style="font:16px/1.6 system-ui;color:#102b4e;padding:28px;max-width:500px;margin:auto">
+ <h2>Problem z uruchomieniem</h2>
+ <p>Połącz się z internetem i ponów uruchomienie. Nie usuwaj aplikacji ani danych Safari. Ponowienie pobierze dostępne uaktualnienie i zachowa lokalną bazę.</p>
+ <button style="padding:13px;border:0;border-radius:10px;background:#1761d8;color:white" id="retry-start">Ponów uruchomienie</button>
+</section>
+<noscript>Włącz JavaScript w przeglądarce.</noscript>
+<script>
+(function(){
+ var error=document.getElementById('startup-error');
+ function check(){
+  if(!document.querySelector('.app-layout,.recovery')){
+    error.hidden=false;
+    document.getElementById('root').hidden=true;
+  }
+ }
+ window.addEventListener('error',function(e){
+  if(e.error||(e.target&&e.target.tagName==='SCRIPT'))setTimeout(check,100);
+ },true);
+ setTimeout(check,15000);
+ document.getElementById('retry-start').onclick=async function(){
+  try{
+   var reg=await navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'});
+   await reg.update();
+   var worker=reg.waiting||reg.installing;
+   if(worker){
+    var activate=function(){if(worker.state==='installed')worker.postMessage('ACTIVATE');};
+    worker.addEventListener('statechange',activate);
+    navigator.serviceWorker.addEventListener('controllerchange',function(){location.reload()});
+    activate();
+    setTimeout(function(){location.reload()},6000);
+    return;
+   }
+  }catch(e){}
+  location.reload();
+ };
+})();
+</script>
+<script src="./assets/react.min.js?v=1.1.0"></script>
+<script src="./assets/react-dom.min.js?v=1.1.0"></script>
+<script src="./dist/app.js?v=1.1.0"></script>
+</body></html>

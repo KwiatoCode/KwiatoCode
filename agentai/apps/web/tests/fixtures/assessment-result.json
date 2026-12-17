@@ -1,0 +1,84 @@
+{
+  "id": "cccccccc-cccc-4ccc-8ccc-cccccccccccc",
+  "material_id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+  "student_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+  "created_at": "2026-09-17T19:52:47",
+  "material_title": "Zażółć — szkic TEST",
+  "student_pseudonym": "TEST-E13A Żółw",
+  "report": {
+    "evaluator_version": "linear-answers-v1",
+    "items": [
+      {
+        "question_id": "60c67ff3-e84c-5d5d-9198-6657a244b580",
+        "answer": "10",
+        "assistance": "INDEPENDENT",
+        "seconds": 90,
+        "error_kind": "UNKNOWN",
+        "number": 1,
+        "statement": "Rozwiąż równanie: 3x + 3 = 33.",
+        "expected_answer": "x = 10",
+        "skill_id": "linear-equations.two-step",
+        "grade": "CORRECT"
+      },
+      {
+        "question_id": "0e7c7502-efba-5136-90f3-5679c3339c65",
+        "answer": "999",
+        "assistance": "UNKNOWN",
+        "seconds": null,
+        "error_kind": "CALCULATION",
+        "number": 2,
+        "statement": "Rozwiąż równanie: −3x − 6 = −30.",
+        "expected_answer": "x = 8",
+        "skill_id": "linear-equations.two-step",
+        "grade": "INCORRECT"
+      },
+      {
+        "question_id": "e5f1ef97-db22-517c-aced-d7a2db48c2cb",
+        "answer": "",
+        "assistance": "UNKNOWN",
+        "seconds": null,
+        "error_kind": "UNKNOWN",
+        "number": 3,
+        "statement": "Rozwiąż równanie: 9x − 5 = 76.",
+        "expected_answer": "x = 9",
+        "skill_id": "linear-equations.two-step",
+        "grade": "UNANSWERED"
+      },
+      {
+        "question_id": "e9202124-f312-5188-9b98-b64511e692c3",
+        "answer": "sqrt(2)",
+        "assistance": "UNKNOWN",
+        "seconds": null,
+        "error_kind": "UNKNOWN",
+        "number": 4,
+        "statement": "Rozwiąż równanie: −9x − 1 = 62.",
+        "expected_answer": "x = -7",
+        "skill_id": "linear-equations.two-step",
+        "grade": "UNRECOGNIZED"
+      },
+      {
+        "question_id": "ba0558ae-2ef2-50c6-8e37-0d9c3bab747a",
+        "answer": "-2",
+        "assistance": "UNKNOWN",
+        "seconds": null,
+        "error_kind": "UNKNOWN",
+        "number": 5,
+        "statement": "Rozwiąż równanie: −3x + 5 = 11.",
+        "expected_answer": "x = -2",
+        "skill_id": "linear-equations.two-step",
+        "grade": "CORRECT"
+      }
+    ],
+    "skills": [
+      {
+        "skill_id": "linear-equations.two-step",
+        "total": 5,
+        "correct": 2,
+        "incorrect": 1,
+        "unanswered": 1,
+        "unrecognized": 1,
+        "independent_correct": 1
+      }
+    ]
+  }
+}

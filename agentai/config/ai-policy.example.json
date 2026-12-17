@@ -1,0 +1,13 @@
+{
+  "schema_version": "ai-policy-v1",
+  "planned_provider": "openai",
+  "planned_model": null,
+  "allow_paid_calls": false,
+  "currency": "PLN",
+  "operation_limit_grosz": 0,
+  "day_limit_grosz": 0,
+  "month_limit_grosz": 0,
+  "max_output_tokens": 2048,
+  "timeout_seconds": 45,
+  "max_retries": 0
+}

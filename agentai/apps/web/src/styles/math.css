@@ -1,0 +1,11 @@
+@font-face{font-family:"AgentAI Math";src:url("/fonts/agentai-math.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+
+.math-copy{white-space:pre-wrap;overflow-wrap:anywhere;font-weight:400}
+math{font-family:"AgentAI Math","Cambria Math","STIX Two Math","DejaVu Math TeX Gyre",math;font-size:1.12em;math-style:normal;max-width:100%;vertical-align:middle}
+.exam-statement{font-family:Georgia,"Times New Roman",serif;font-size:20px;line-height:1.85;color:#18251f;font-weight:400;letter-spacing:normal;overflow-wrap:anywhere}
+.exam-line{margin:0 0 .9em;white-space:pre-wrap}.exam-line:last-child{margin-bottom:0}
+.exam-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 30px;margin:22px 0;break-inside:avoid}
+.exam-choice{display:flex;align-items:baseline;gap:14px;min-width:0;padding:8px 0;font-weight:400}.exam-choice>span{min-width:0;overflow-wrap:anywhere}.exam-choice strong{font-family:Arial,sans-serif;font-size:.8em}
+@media(max-width:500px){.exam-statement{font-size:19px}.exam-choices{grid-template-columns:minmax(0,1fr);gap:8px}.exam-choice{padding:5px 0}}
+
+.learning-panel .learning-question{background:white;border:1px solid #cdd6d0;border-radius:3px;padding:30px;margin:22px 0;font-size:21px;box-shadow:0 3px 12px #172e2110}.learning-panel .learning-question p{font:inherit}.learning-panel article>h3{padding-bottom:14px;border-bottom:2px solid #223c30}.learning-panel .math-copy{line-height:1.9}.learning-panel article>ol{padding-left:24px;line-height:1.9}.learning-panel article>ol li{margin:14px 0}@media(max-width:600px){.learning-panel .learning-question{padding:20px 16px;font-size:20px}}

@@ -1,0 +1,12 @@
+{
+  "schema_version": "ai-live-policy-v1",
+  "enabled": false,
+  "model": null,
+  "input_grosz_per_million": 0,
+  "output_grosz_per_million": 0,
+  "operation_limit_grosz": 0,
+  "day_limit_grosz": 0,
+  "month_limit_grosz": 0,
+  "max_output_tokens": 512,
+  "timeout_seconds": 40
+}

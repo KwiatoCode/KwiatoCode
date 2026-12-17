@@ -1,0 +1,18 @@
+import Link from "next/link";
+import { Icon, type IconName } from "./icon";
+const modules: { href:string; icon:IconName; title:string; text:string; label:string }[] = [
+ {href:"/generator",icon:"spark",title:"Ułóż własny zestaw",text:"Zadania maturalne lub ćwiczenia tematyczne. Wybierz zakres i przygotuj materiał na najbliższe zajęcia.",label:"Generator"},
+ {href:"/zrodla-cke",icon:"document",title:"Sięgnij do arkuszy",text:"Oficjalne publikacje CKE i OKE. Wyszukuj roczniki, arkusze oraz zasady oceniania.",label:"Źródła CKE"},
+ {href:"/uczniowie",icon:"people",title:"Zaplanuj kolejny krok",text:"Wróć do profilu ucznia, historii wyników i planu powtórek. Dobierz pracę do jego potrzeb.",label:"Uczniowie"},
+];
+export function Dashboard({ internet=false }: {internet?:boolean}) {
+ return <>
+  <div className="dashboard-heading"><div><p className="eyebrow">TWÓJ WARSZTAT MATEMATYCZNY</p><h1 className="page-title">Dobra lekcja zaczyna się tutaj.</h1></div><span className="badge">MATEMATYKA · PODSTAWA</span></div>
+  <section className="studio-hero" aria-labelledby="studio-title"><div className="studio-copy"><span className="hero-label"><Icon name="spark" width="15" height="15"/> GENERATOR MATERIAŁÓW</span><h2 id="studio-title">Mniej przygotowań.<br/><em>Więcej czasu na naukę.</em></h2><p>Od wyboru tematów do gotowej karty pracy. Zadania, rozwiązania i osobne wydania dla ucznia oraz nauczyciela — w jednym miejscu.</p><div className="hero-actions"><Link href="/generator" className="button primary">Utwórz zestaw zadań <Icon name="arrow"/></Link><Link href="/materialy" className="text-link">Moje materiały ↗</Link></div></div>
+   <div className="hero-art" aria-hidden="true"><span className="art-orbit orbit-one"/><span className="art-orbit orbit-two"/><div className="math-sheet"><span className="sheet-kicker">MATEMATYKA / KARTA PRACY</span><strong>Wszystko zaczyna<br/>się od pytania.</strong><span className="sheet-formula">f(x) = ax² + bx + c</span><div className="sheet-chart"><svg viewBox="0 0 240 120"><path d="M15 90H225M65 10V112" stroke="#accac0" fill="none"/><path d="M30 20Q105 180 205 12" stroke="#217462" strokeWidth="3" fill="none"/><circle cx="115" cy="84" r="4" fill="#dca84d"/></svg></div><span className="sheet-line"/><span className="sheet-line short"/></div><span className="math-sticker">x = ?</span></div>
+  </section>
+  <div className="summary-strip" aria-label="Zakres generatora"><div><strong>13</strong><small>działów matematyki</small></div><div><strong>28</strong><small>rodzin zadań maturalnych</small></div><div><strong>114</strong><small>rodzin ćwiczeń tematycznych</small></div><div><strong>PDF + DOCX</strong><small>osobne wydania dla ucznia i nauczyciela</small></div></div>
+  <section aria-labelledby="modules-title"><div className="section-heading"><h2 id="modules-title">Nad czym dziś pracujemy?</h2><Link href="/program-nauki" className="text-link">Program nauki ↗</Link></div><div className="module-grid">{modules.map((item,i)=><Link className="module-card panel" key={item.href} href={item.href}><div className="module-card-top"><span className="small-icon"><Icon name={item.icon}/></span><span className="module-number">0{i+1}</span></div><p className="card-eyebrow">{item.label}</p><h3>{item.title}</h3><p>{item.text}</p><span className="card-link">Otwórz <Icon name="arrow" width="17" height="17"/></span></Link>)}</div></section>
+  <aside className="workflow-note"><span className="small-icon"><Icon name="check"/></span><div><strong>Twój przegląd zamyka proces.</strong><p>Generator sprawdza matematykę. Ty zatwierdzasz materiał przed wydaniem uczniowi.{internet ? " Program ucznia udostępniasz osobno w zakładce Program nauki." : " Pracujesz w lokalnym panelu nauczyciela."}</p></div></aside>
+ </>;
+}

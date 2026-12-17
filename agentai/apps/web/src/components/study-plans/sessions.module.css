@@ -1,0 +1,12 @@
+.section { margin: 1.5rem 0; border-top: 2px solid #dce7e2; padding-top: 1rem; }
+.section h3 { font-size: 1.15rem; font-weight: 750; }
+.list { padding: 0; margin: 1rem 0; display: grid; gap: .8rem; list-style: none; }
+.list li { padding: 1rem; border: 1px solid #cad8d1; border-radius: 12px; display: grid; gap: .8rem; background: #f8fbf9; }
+.list small { display: block; margin-top: .35rem; color: #475569; }
+.badge { display: inline-block; margin: .3rem .7rem; font-weight: 700; }
+.actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+.actions button { min-height: 44px; }
+.counts { font-weight: 700; }
+.error { padding: .75rem; background: #fff3de; border-left: 4px solid #a16207; }
+.note { color: #475569; font-size: .88rem; }
+@media (max-width: 650px) { .badge { display: block; margin: .3rem 0; } .actions { display: grid; } }

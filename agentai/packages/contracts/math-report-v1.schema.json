@@ -1,0 +1,155 @@
+{
+  "$defs": {
+    "MathCheck": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "enum": [
+            "STATEMENT",
+            "DOMAIN",
+            "ANSWER",
+            "SUBSTITUTION",
+            "STEPS",
+            "RUBRIC"
+          ],
+          "title": "Code",
+          "type": "string"
+        },
+        "detail": {
+          "maxLength": 250,
+          "minLength": 1,
+          "title": "Detail",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "PASSED",
+            "FAILED",
+            "UNSUPPORTED"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "status",
+        "detail"
+      ],
+      "title": "MathCheck",
+      "type": "object"
+    },
+    "QuestionResult": {
+      "additionalProperties": false,
+      "properties": {
+        "checks": {
+          "items": {
+            "$ref": "#/$defs/MathCheck"
+          },
+          "maxItems": 6,
+          "minItems": 6,
+          "title": "Checks",
+          "type": "array"
+        },
+        "computed_answer": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "Computed Answer",
+          "type": "string"
+        },
+        "content_hash": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Content Hash",
+          "type": "string"
+        },
+        "number": {
+          "maximum": 30,
+          "minimum": 1,
+          "title": "Number",
+          "type": "integer"
+        },
+        "question_id": {
+          "pattern": "^[0-9a-f-]{36}$",
+          "title": "Question Id",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "VERIFIED",
+            "REQUIRES_REVIEW",
+            "REJECTED"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "question_id",
+        "number",
+        "content_hash",
+        "status",
+        "computed_answer",
+        "checks"
+      ],
+      "title": "QuestionResult",
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Validation results, not publication approval. Cross-field rules: docs/ETAP-8-WALIDATOR.md.",
+  "properties": {
+    "approval_status": {
+      "const": "UNAPPROVED",
+      "title": "Approval Status",
+      "type": "string"
+    },
+    "results": {
+      "items": {
+        "$ref": "#/$defs/QuestionResult"
+      },
+      "maxItems": 30,
+      "minItems": 1,
+      "title": "Results",
+      "type": "array"
+    },
+    "schema_version": {
+      "const": "math-report-v1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "VERIFIED",
+        "REQUIRES_REVIEW",
+        "REJECTED"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "validator_version": {
+      "enum": [
+        "linear-check-v1",
+        "curriculum-check-v1",
+        "exam-check-v1"
+      ],
+      "title": "Validator Version",
+      "type": "string"
+    },
+    "worksheet_hash": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Worksheet Hash",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "validator_version",
+    "worksheet_hash",
+    "status",
+    "approval_status",
+    "results"
+  ],
+  "title": "MathReport",
+  "type": "object"
+}

@@ -1,0 +1,26 @@
+# Secrets and local reports
+.env
+.env.*
+!.env.example
+.agentai/
+*.log
+# Dependencies and generated artifacts
+node_modules/
+.next/
+out/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+coverage/
+htmlcov/
+*.py[cod]
+# Later local storage: no student files in Git
+storage/
+backups/
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

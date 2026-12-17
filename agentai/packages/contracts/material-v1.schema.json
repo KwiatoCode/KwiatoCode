@@ -1,0 +1,1339 @@
+{
+  "$defs": {
+    "ApprovalRecord": {
+      "additionalProperties": false,
+      "properties": {
+        "approved_at": {
+          "format": "date-time",
+          "title": "Approved At",
+          "type": "string"
+        },
+        "content_hash": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Content Hash",
+          "type": "string"
+        },
+        "reviewer": {
+          "const": "LOCAL_TUTOR",
+          "title": "Reviewer",
+          "type": "string"
+        },
+        "schema_version": {
+          "const": "approval-v1",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "status": {
+          "const": "APPROVED",
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "schema_version",
+        "status",
+        "reviewer",
+        "approved_at",
+        "content_hash"
+      ],
+      "title": "ApprovalRecord",
+      "type": "object"
+    },
+    "CurriculumGenerationRequest": {
+      "additionalProperties": false,
+      "properties": {
+        "count": {
+          "maximum": 30,
+          "minimum": 1,
+          "title": "Count",
+          "type": "integer"
+        },
+        "difficulty": {
+          "enum": [
+            "P0",
+            "P1"
+          ],
+          "title": "Difficulty",
+          "type": "string"
+        },
+        "duration_minutes": {
+          "maximum": 180,
+          "minimum": 5,
+          "title": "Duration Minutes",
+          "type": "integer"
+        },
+        "kind": {
+          "const": "WORKSHEET",
+          "title": "Kind",
+          "type": "string"
+        },
+        "seed": {
+          "maximum": 999999999,
+          "minimum": 0,
+          "title": "Seed",
+          "type": "integer"
+        },
+        "skill_ids": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 120,
+          "minItems": 1,
+          "title": "Skill Ids",
+          "type": "array"
+        },
+        "topic": {
+          "const": "BASIC_MATHEMATICS",
+          "title": "Topic",
+          "type": "string"
+        }
+      },
+      "required": [
+        "topic",
+        "kind",
+        "difficulty",
+        "count",
+        "duration_minutes",
+        "seed",
+        "skill_ids"
+      ],
+      "title": "CurriculumGenerationRequest",
+      "type": "object"
+    },
+    "CurriculumQuestion": {
+      "additionalProperties": false,
+      "properties": {
+        "answer": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "Answer",
+          "type": "string"
+        },
+        "answer_type": {
+          "const": "SHORT",
+          "title": "Answer Type",
+          "type": "string"
+        },
+        "assumptions": {
+          "items": {
+            "maxLength": 1500,
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "maxItems": 5,
+          "minItems": 1,
+          "title": "Assumptions",
+          "type": "array"
+        },
+        "difficulty": {
+          "enum": [
+            "P0",
+            "P1"
+          ],
+          "title": "Difficulty",
+          "type": "string"
+        },
+        "estimated_minutes": {
+          "maximum": 8,
+          "minimum": 1,
+          "title": "Estimated Minutes",
+          "type": "integer"
+        },
+        "id": {
+          "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-5[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "number": {
+          "maximum": 30,
+          "minimum": 1,
+          "title": "Number",
+          "type": "integer"
+        },
+        "points": {
+          "maximum": 2,
+          "minimum": 1,
+          "title": "Points",
+          "type": "integer"
+        },
+        "review_reason": {
+          "const": "NOT_YET_VALIDATED",
+          "title": "Review Reason",
+          "type": "string"
+        },
+        "schema_version": {
+          "const": "question-v2",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "scoring_rubric": {
+          "items": {
+            "$ref": "#/$defs/ScoringCriterion"
+          },
+          "maxItems": 2,
+          "minItems": 1,
+          "title": "Scoring Rubric",
+          "type": "array"
+        },
+        "skill_ids": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 1,
+          "minItems": 1,
+          "title": "Skill Ids",
+          "type": "array"
+        },
+        "solution_steps": {
+          "items": {
+            "maxLength": 1500,
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "maxItems": 5,
+          "minItems": 1,
+          "title": "Solution Steps",
+          "type": "array"
+        },
+        "source_kind": {
+          "const": "ORIGINAL",
+          "title": "Source Kind",
+          "type": "string"
+        },
+        "source_refs": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 0,
+          "title": "Source Refs",
+          "type": "array"
+        },
+        "statement": {
+          "maxLength": 1000,
+          "minLength": 1,
+          "title": "Statement",
+          "type": "string"
+        },
+        "template_version": {
+          "const": "curriculum-v1",
+          "title": "Template Version",
+          "type": "string"
+        },
+        "validator_status": {
+          "const": "REQUIRES_REVIEW",
+          "title": "Validator Status",
+          "type": "string"
+        },
+        "validator_version": {
+          "title": "Validator Version",
+          "type": "null"
+        },
+        "verification_spec": {
+          "$ref": "#/$defs/CurriculumSpec"
+        }
+      },
+      "required": [
+        "schema_version",
+        "id",
+        "number",
+        "difficulty",
+        "skill_ids",
+        "answer_type",
+        "statement",
+        "answer",
+        "solution_steps",
+        "points",
+        "scoring_rubric",
+        "estimated_minutes",
+        "assumptions",
+        "verification_spec",
+        "source_kind",
+        "source_refs",
+        "template_version",
+        "validator_status",
+        "validator_version",
+        "review_reason"
+      ],
+      "title": "CurriculumQuestion",
+      "type": "object"
+    },
+    "CurriculumSpec": {
+      "additionalProperties": false,
+      "properties": {
+        "difficulty": {
+          "enum": [
+            "P0",
+            "P1"
+          ],
+          "title": "Difficulty",
+          "type": "string"
+        },
+        "kind": {
+          "const": "CURRICULUM",
+          "title": "Kind",
+          "type": "string"
+        },
+        "parameters": {
+          "additionalProperties": {
+            "maximum": 1000000000,
+            "minimum": -1000000000,
+            "type": "integer"
+          },
+          "maxProperties": 12,
+          "minProperties": 1,
+          "title": "Parameters",
+          "type": "object"
+        },
+        "seed": {
+          "maximum": 999999999,
+          "minimum": 0,
+          "title": "Seed",
+          "type": "integer"
+        },
+        "skill": {
+          "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+          "title": "Skill",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "skill",
+        "seed",
+        "difficulty",
+        "parameters"
+      ],
+      "title": "CurriculumSpec",
+      "type": "object"
+    },
+    "CurriculumWorksheet": {
+      "additionalProperties": false,
+      "properties": {
+        "estimated_minutes": {
+          "maximum": 240,
+          "minimum": 1,
+          "title": "Estimated Minutes",
+          "type": "integer"
+        },
+        "parameters": {
+          "$ref": "#/$defs/CurriculumGenerationRequest"
+        },
+        "provider": {
+          "const": "curriculum",
+          "title": "Provider",
+          "type": "string"
+        },
+        "questions": {
+          "items": {
+            "$ref": "#/$defs/CurriculumQuestion"
+          },
+          "maxItems": 30,
+          "minItems": 1,
+          "title": "Questions",
+          "type": "array"
+        },
+        "schema_version": {
+          "const": "worksheet-v2",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "status": {
+          "const": "REQUIRES_REVIEW",
+          "title": "Status",
+          "type": "string"
+        },
+        "template_version": {
+          "const": "curriculum-v1",
+          "title": "Template Version",
+          "type": "string"
+        },
+        "title": {
+          "maxLength": 150,
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "total_points": {
+          "maximum": 120,
+          "minimum": 1,
+          "title": "Total Points",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "schema_version",
+        "template_version",
+        "provider",
+        "status",
+        "title",
+        "parameters",
+        "total_points",
+        "estimated_minutes",
+        "questions"
+      ],
+      "title": "CurriculumWorksheet",
+      "type": "object"
+    },
+    "ExamGenerationRequest": {
+      "additionalProperties": false,
+      "properties": {
+        "count": {
+          "maximum": 30,
+          "minimum": 1,
+          "title": "Count",
+          "type": "integer"
+        },
+        "difficulty": {
+          "enum": [
+            "P0",
+            "P1"
+          ],
+          "title": "Difficulty",
+          "type": "string"
+        },
+        "duration_minutes": {
+          "maximum": 180,
+          "minimum": 5,
+          "title": "Duration Minutes",
+          "type": "integer"
+        },
+        "kind": {
+          "const": "WORKSHEET",
+          "title": "Kind",
+          "type": "string"
+        },
+        "seed": {
+          "maximum": 999999999,
+          "minimum": 0,
+          "title": "Seed",
+          "type": "integer"
+        },
+        "skill_ids": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 120,
+          "minItems": 1,
+          "title": "Skill Ids",
+          "type": "array"
+        },
+        "topic": {
+          "const": "EXAM_MATHEMATICS",
+          "title": "Topic",
+          "type": "string"
+        }
+      },
+      "required": [
+        "topic",
+        "kind",
+        "difficulty",
+        "count",
+        "duration_minutes",
+        "seed",
+        "skill_ids"
+      ],
+      "title": "ExamGenerationRequest",
+      "type": "object"
+    },
+    "ExamQuestion": {
+      "additionalProperties": false,
+      "properties": {
+        "answer": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "Answer",
+          "type": "string"
+        },
+        "answer_type": {
+          "enum": [
+            "CHOICE",
+            "TRUE_FALSE",
+            "OPEN"
+          ],
+          "title": "Answer Type",
+          "type": "string"
+        },
+        "assumptions": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 0,
+          "title": "Assumptions",
+          "type": "array"
+        },
+        "difficulty": {
+          "enum": [
+            "P0",
+            "P1"
+          ],
+          "title": "Difficulty",
+          "type": "string"
+        },
+        "estimated_minutes": {
+          "maximum": 12,
+          "minimum": 1,
+          "title": "Estimated Minutes",
+          "type": "integer"
+        },
+        "id": {
+          "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-5[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "number": {
+          "maximum": 30,
+          "minimum": 1,
+          "title": "Number",
+          "type": "integer"
+        },
+        "points": {
+          "maximum": 4,
+          "minimum": 1,
+          "title": "Points",
+          "type": "integer"
+        },
+        "review_reason": {
+          "const": "NOT_YET_VALIDATED",
+          "title": "Review Reason",
+          "type": "string"
+        },
+        "schema_version": {
+          "const": "question-v3",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "scoring_rubric": {
+          "items": {
+            "$ref": "#/$defs/ScoringCriterion"
+          },
+          "maxItems": 4,
+          "minItems": 1,
+          "title": "Scoring Rubric",
+          "type": "array"
+        },
+        "skill_ids": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 1,
+          "minItems": 1,
+          "title": "Skill Ids",
+          "type": "array"
+        },
+        "solution_steps": {
+          "items": {
+            "maxLength": 1500,
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "maxItems": 5,
+          "minItems": 1,
+          "title": "Solution Steps",
+          "type": "array"
+        },
+        "source_kind": {
+          "const": "ORIGINAL",
+          "title": "Source Kind",
+          "type": "string"
+        },
+        "source_refs": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 0,
+          "title": "Source Refs",
+          "type": "array"
+        },
+        "statement": {
+          "maxLength": 1800,
+          "minLength": 1,
+          "title": "Statement",
+          "type": "string"
+        },
+        "template_version": {
+          "const": "exam-v1",
+          "title": "Template Version",
+          "type": "string"
+        },
+        "validator_status": {
+          "const": "REQUIRES_REVIEW",
+          "title": "Validator Status",
+          "type": "string"
+        },
+        "validator_version": {
+          "title": "Validator Version",
+          "type": "null"
+        },
+        "verification_spec": {
+          "$ref": "#/$defs/ExamSpec"
+        }
+      },
+      "required": [
+        "schema_version",
+        "id",
+        "number",
+        "difficulty",
+        "skill_ids",
+        "answer_type",
+        "statement",
+        "answer",
+        "solution_steps",
+        "points",
+        "scoring_rubric",
+        "estimated_minutes",
+        "assumptions",
+        "verification_spec",
+        "source_kind",
+        "source_refs",
+        "template_version",
+        "validator_status",
+        "validator_version",
+        "review_reason"
+      ],
+      "title": "ExamQuestion",
+      "type": "object"
+    },
+    "ExamSpec": {
+      "additionalProperties": false,
+      "properties": {
+        "difficulty": {
+          "enum": [
+            "P0",
+            "P1"
+          ],
+          "title": "Difficulty",
+          "type": "string"
+        },
+        "kind": {
+          "const": "EXAM",
+          "title": "Kind",
+          "type": "string"
+        },
+        "parameters": {
+          "additionalProperties": {
+            "maximum": 1000000000,
+            "minimum": -1000000000,
+            "type": "integer"
+          },
+          "maxProperties": 20,
+          "minProperties": 1,
+          "title": "Parameters",
+          "type": "object"
+        },
+        "seed": {
+          "maximum": 999999999,
+          "minimum": 0,
+          "title": "Seed",
+          "type": "integer"
+        },
+        "skill": {
+          "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+          "title": "Skill",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "skill",
+        "seed",
+        "difficulty",
+        "parameters"
+      ],
+      "title": "ExamSpec",
+      "type": "object"
+    },
+    "ExamWorksheet": {
+      "additionalProperties": false,
+      "properties": {
+        "estimated_minutes": {
+          "maximum": 360,
+          "minimum": 1,
+          "title": "Estimated Minutes",
+          "type": "integer"
+        },
+        "parameters": {
+          "$ref": "#/$defs/ExamGenerationRequest"
+        },
+        "provider": {
+          "const": "exam",
+          "title": "Provider",
+          "type": "string"
+        },
+        "questions": {
+          "items": {
+            "$ref": "#/$defs/ExamQuestion"
+          },
+          "maxItems": 30,
+          "minItems": 1,
+          "title": "Questions",
+          "type": "array"
+        },
+        "schema_version": {
+          "const": "worksheet-v3",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "status": {
+          "const": "REQUIRES_REVIEW",
+          "title": "Status",
+          "type": "string"
+        },
+        "template_version": {
+          "const": "exam-v1",
+          "title": "Template Version",
+          "type": "string"
+        },
+        "title": {
+          "maxLength": 150,
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "total_points": {
+          "maximum": 120,
+          "minimum": 1,
+          "title": "Total Points",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "schema_version",
+        "template_version",
+        "provider",
+        "status",
+        "title",
+        "parameters",
+        "total_points",
+        "estimated_minutes",
+        "questions"
+      ],
+      "title": "ExamWorksheet",
+      "type": "object"
+    },
+    "GenerationRequest": {
+      "additionalProperties": false,
+      "properties": {
+        "count": {
+          "maximum": 10,
+          "minimum": 1,
+          "title": "Count",
+          "type": "integer"
+        },
+        "difficulty": {
+          "enum": [
+            "P0",
+            "P1"
+          ],
+          "title": "Difficulty",
+          "type": "string"
+        },
+        "duration_minutes": {
+          "maximum": 90,
+          "minimum": 5,
+          "title": "Duration Minutes",
+          "type": "integer"
+        },
+        "kind": {
+          "const": "WORKSHEET",
+          "title": "Kind",
+          "type": "string"
+        },
+        "seed": {
+          "maximum": 999999999,
+          "minimum": 0,
+          "title": "Seed",
+          "type": "integer"
+        },
+        "topic": {
+          "const": "LINEAR_EQUATIONS",
+          "title": "Topic",
+          "type": "string"
+        }
+      },
+      "required": [
+        "topic",
+        "kind",
+        "difficulty",
+        "count",
+        "duration_minutes",
+        "seed"
+      ],
+      "title": "GenerationRequest",
+      "type": "object"
+    },
+    "LinearEquationSpec": {
+      "additionalProperties": false,
+      "description": "Typed coefficients for the existing template. Never executable code.",
+      "properties": {
+        "a": {
+          "maximum": 9,
+          "minimum": -9,
+          "title": "A",
+          "type": "integer"
+        },
+        "b": {
+          "maximum": 9,
+          "minimum": -9,
+          "title": "B",
+          "type": "integer"
+        },
+        "c": {
+          "maximum": 99,
+          "minimum": -99,
+          "title": "C",
+          "type": "integer"
+        },
+        "domain": {
+          "const": "REAL",
+          "title": "Domain",
+          "type": "string"
+        },
+        "kind": {
+          "const": "LINEAR_EQUATION",
+          "title": "Kind",
+          "type": "string"
+        },
+        "variable": {
+          "const": "x",
+          "title": "Variable",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "variable",
+        "domain",
+        "a",
+        "b",
+        "c"
+      ],
+      "title": "LinearEquationSpec",
+      "type": "object"
+    },
+    "MaterialContent": {
+      "additionalProperties": false,
+      "properties": {
+        "approval": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ApprovalRecord"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "report": {
+          "$ref": "#/$defs/MathReport"
+        },
+        "schema_version": {
+          "const": "material-v1",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "worksheet": {
+          "discriminator": {
+            "mapping": {
+              "worksheet-v1": "#/$defs/MockWorksheet",
+              "worksheet-v2": "#/$defs/CurriculumWorksheet",
+              "worksheet-v3": "#/$defs/ExamWorksheet"
+            },
+            "propertyName": "schema_version"
+          },
+          "oneOf": [
+            {
+              "$ref": "#/$defs/MockWorksheet"
+            },
+            {
+              "$ref": "#/$defs/CurriculumWorksheet"
+            },
+            {
+              "$ref": "#/$defs/ExamWorksheet"
+            }
+          ],
+          "title": "Worksheet"
+        }
+      },
+      "required": [
+        "schema_version",
+        "worksheet",
+        "report"
+      ],
+      "title": "MaterialContent",
+      "type": "object"
+    },
+    "MathCheck": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "enum": [
+            "STATEMENT",
+            "DOMAIN",
+            "ANSWER",
+            "SUBSTITUTION",
+            "STEPS",
+            "RUBRIC"
+          ],
+          "title": "Code",
+          "type": "string"
+        },
+        "detail": {
+          "maxLength": 250,
+          "minLength": 1,
+          "title": "Detail",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "PASSED",
+            "FAILED",
+            "UNSUPPORTED"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "status",
+        "detail"
+      ],
+      "title": "MathCheck",
+      "type": "object"
+    },
+    "MathReport": {
+      "additionalProperties": false,
+      "properties": {
+        "approval_status": {
+          "const": "UNAPPROVED",
+          "title": "Approval Status",
+          "type": "string"
+        },
+        "results": {
+          "items": {
+            "$ref": "#/$defs/QuestionResult"
+          },
+          "maxItems": 30,
+          "minItems": 1,
+          "title": "Results",
+          "type": "array"
+        },
+        "schema_version": {
+          "const": "math-report-v1",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "VERIFIED",
+            "REQUIRES_REVIEW",
+            "REJECTED"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "validator_version": {
+          "enum": [
+            "linear-check-v1",
+            "curriculum-check-v1",
+            "exam-check-v1"
+          ],
+          "title": "Validator Version",
+          "type": "string"
+        },
+        "worksheet_hash": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Worksheet Hash",
+          "type": "string"
+        }
+      },
+      "required": [
+        "schema_version",
+        "validator_version",
+        "worksheet_hash",
+        "status",
+        "approval_status",
+        "results"
+      ],
+      "title": "MathReport",
+      "type": "object"
+    },
+    "MockWorksheet": {
+      "additionalProperties": false,
+      "properties": {
+        "estimated_minutes": {
+          "maximum": 50,
+          "minimum": 1,
+          "title": "Estimated Minutes",
+          "type": "integer"
+        },
+        "parameters": {
+          "$ref": "#/$defs/GenerationRequest"
+        },
+        "provider": {
+          "enum": [
+            "mock",
+            "ai-import"
+          ],
+          "title": "Provider",
+          "type": "string"
+        },
+        "questions": {
+          "items": {
+            "$ref": "#/$defs/Question"
+          },
+          "maxItems": 10,
+          "minItems": 1,
+          "title": "Questions",
+          "type": "array"
+        },
+        "schema_version": {
+          "const": "worksheet-v1",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "status": {
+          "const": "REQUIRES_REVIEW",
+          "title": "Status",
+          "type": "string"
+        },
+        "template_version": {
+          "const": "linear-v1",
+          "title": "Template Version",
+          "type": "string"
+        },
+        "title": {
+          "maxLength": 150,
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "total_points": {
+          "maximum": 20,
+          "minimum": 1,
+          "title": "Total Points",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "schema_version",
+        "template_version",
+        "provider",
+        "status",
+        "title",
+        "parameters",
+        "total_points",
+        "estimated_minutes",
+        "questions"
+      ],
+      "title": "MockWorksheet",
+      "type": "object"
+    },
+    "Question": {
+      "additionalProperties": false,
+      "properties": {
+        "answer": {
+          "maxLength": 80,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Answer",
+          "type": "string"
+        },
+        "answer_type": {
+          "const": "SHORT",
+          "title": "Answer Type",
+          "type": "string"
+        },
+        "assumptions": {
+          "items": {
+            "const": "x \u2208 \u211d",
+            "type": "string"
+          },
+          "maxItems": 1,
+          "minItems": 1,
+          "title": "Assumptions",
+          "type": "array"
+        },
+        "difficulty": {
+          "enum": [
+            "P0",
+            "P1"
+          ],
+          "title": "Difficulty",
+          "type": "string"
+        },
+        "estimated_minutes": {
+          "maximum": 5,
+          "minimum": 1,
+          "title": "Estimated Minutes",
+          "type": "integer"
+        },
+        "id": {
+          "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-5[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "number": {
+          "maximum": 10,
+          "minimum": 1,
+          "title": "Number",
+          "type": "integer"
+        },
+        "points": {
+          "maximum": 2,
+          "minimum": 1,
+          "title": "Points",
+          "type": "integer"
+        },
+        "review_reason": {
+          "const": "NOT_YET_VALIDATED",
+          "title": "Review Reason",
+          "type": "string"
+        },
+        "schema_version": {
+          "const": "question-v1",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "scoring_rubric": {
+          "items": {
+            "$ref": "#/$defs/ScoringCriterion"
+          },
+          "maxItems": 2,
+          "minItems": 1,
+          "title": "Scoring Rubric",
+          "type": "array"
+        },
+        "skill_ids": {
+          "items": {
+            "enum": [
+              "linear-equations.one-step",
+              "linear-equations.two-step"
+            ],
+            "type": "string"
+          },
+          "maxItems": 1,
+          "minItems": 1,
+          "title": "Skill Ids",
+          "type": "array"
+        },
+        "solution_steps": {
+          "items": {
+            "maxLength": 250,
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "maxItems": 5,
+          "minItems": 1,
+          "title": "Solution Steps",
+          "type": "array"
+        },
+        "source_kind": {
+          "enum": [
+            "ORIGINAL",
+            "GENERATED"
+          ],
+          "title": "Source Kind",
+          "type": "string"
+        },
+        "source_refs": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 1,
+          "title": "Source Refs",
+          "type": "array"
+        },
+        "statement": {
+          "maxLength": 250,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Statement",
+          "type": "string"
+        },
+        "template_version": {
+          "const": "linear-v1",
+          "title": "Template Version",
+          "type": "string"
+        },
+        "validator_status": {
+          "const": "REQUIRES_REVIEW",
+          "title": "Validator Status",
+          "type": "string"
+        },
+        "validator_version": {
+          "title": "Validator Version",
+          "type": "null"
+        },
+        "verification_spec": {
+          "$ref": "#/$defs/LinearEquationSpec"
+        }
+      },
+      "required": [
+        "schema_version",
+        "id",
+        "number",
+        "difficulty",
+        "skill_ids",
+        "answer_type",
+        "statement",
+        "answer",
+        "solution_steps",
+        "points",
+        "scoring_rubric",
+        "estimated_minutes",
+        "assumptions",
+        "verification_spec",
+        "source_kind",
+        "source_refs",
+        "template_version",
+        "validator_status",
+        "validator_version",
+        "review_reason"
+      ],
+      "title": "Question",
+      "type": "object"
+    },
+    "QuestionResult": {
+      "additionalProperties": false,
+      "properties": {
+        "checks": {
+          "items": {
+            "$ref": "#/$defs/MathCheck"
+          },
+          "maxItems": 6,
+          "minItems": 6,
+          "title": "Checks",
+          "type": "array"
+        },
+        "computed_answer": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "Computed Answer",
+          "type": "string"
+        },
+        "content_hash": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Content Hash",
+          "type": "string"
+        },
+        "number": {
+          "maximum": 30,
+          "minimum": 1,
+          "title": "Number",
+          "type": "integer"
+        },
+        "question_id": {
+          "pattern": "^[0-9a-f-]{36}$",
+          "title": "Question Id",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "VERIFIED",
+            "REQUIRES_REVIEW",
+            "REJECTED"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "question_id",
+        "number",
+        "content_hash",
+        "status",
+        "computed_answer",
+        "checks"
+      ],
+      "title": "QuestionResult",
+      "type": "object"
+    },
+    "ScoringCriterion": {
+      "additionalProperties": false,
+      "properties": {
+        "criterion": {
+          "maxLength": 250,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Criterion",
+          "type": "string"
+        },
+        "points": {
+          "maximum": 2,
+          "minimum": 1,
+          "title": "Points",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "criterion",
+        "points"
+      ],
+      "title": "ScoringCriterion",
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "content": {
+      "$ref": "#/$defs/MaterialContent"
+    },
+    "created_at": {
+      "format": "date-time",
+      "title": "Created At",
+      "type": "string"
+    },
+    "id": {
+      "format": "uuid",
+      "title": "Id",
+      "type": "string"
+    },
+    "question_count": {
+      "maximum": 30,
+      "minimum": 1,
+      "title": "Question Count",
+      "type": "integer"
+    },
+    "status": {
+      "enum": [
+        "DRAFT",
+        "READY"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "title": {
+      "maxLength": 150,
+      "minLength": 1,
+      "title": "Title",
+      "type": "string"
+    },
+    "validation_status": {
+      "enum": [
+        "VERIFIED",
+        "REQUIRES_REVIEW",
+        "REJECTED"
+      ],
+      "title": "Validation Status",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "status",
+    "created_at",
+    "validation_status",
+    "question_count",
+    "content"
+  ],
+  "title": "MaterialRead",
+  "type": "object"
+}

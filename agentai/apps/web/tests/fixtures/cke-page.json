@@ -1,0 +1,75 @@
+{
+  "schema_version": "cke-source-page-v1",
+  "catalog_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+  "items": [
+    {
+      "revision": 1,
+      "formula": "2023",
+      "level": "BASIC",
+      "retrieved_on": "2026-09-18",
+      "id": "matematyka-pp-informator-2025",
+      "title": "Informator CKE — matematyka, poziom podstawowy, od 2024/2025",
+      "description": "Opis egzaminu i przykładowe zadania. Dla wybranego rocznika sprawdź także aktualne komunikaty CKE.",
+      "kind": "INFORMATOR",
+      "year": 2025,
+      "tags": [
+        "matematyka",
+        "informator",
+        "poziom podstawowy",
+        "formuła 2023"
+      ],
+      "source_url": "https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/Informatory/2024/Informator_EM2024_matematyka_pp.pdf",
+      "landing_url": "https://egzaminy.gov.pl/cke/egzamin-maturalny/formula-2023/informatory",
+      "sha256": "88a0ea8e2ee444506cca5e89c860178e33b04f181650a36d9c9b4dc9bbe625b2",
+      "size_bytes": 4408022
+    },
+    {
+      "revision": 1,
+      "formula": "2023",
+      "level": "BASIC",
+      "retrieved_on": "2026-09-18",
+      "id": "matematyka-pp-maj-2026-arkusz-a",
+      "title": "Matematyka — maj 2026, poziom podstawowy, arkusz A",
+      "description": "Arkusz MMAP-P0-100-A-2605. Dokument historyczny konkretnej sesji, nie zestaw zadań utworzony przez aplikację.",
+      "kind": "ARKUSZ",
+      "year": 2026,
+      "tags": [
+        "matematyka",
+        "maj",
+        "arkusz",
+        "MMAP-P0-100-A-2605"
+      ],
+      "source_url": "https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/Arkusze_egzaminacyjne/2026/Matematyka/poziom_podstawowy/MMAP-P0-100-A-2605-arkusz.pdf",
+      "landing_url": "https://egzaminy.gov.pl/cke/materialy-egzaminacyjne/egzamin-maturalny?formula=formula-2023",
+      "sha256": "b7bd89434ca5ccfa33824b0cf063ff7cddff47b353059ecf225418e29beee71d",
+      "size_bytes": 3859238
+    },
+    {
+      "revision": 1,
+      "formula": "2023",
+      "level": "BASIC",
+      "retrieved_on": "2026-09-18",
+      "id": "matematyka-pp-maj-2026-zasady",
+      "title": "Matematyka — maj 2026, poziom podstawowy, zasady oceniania",
+      "description": "Zasady oceniania opublikowane przy arkuszu z maja 2026. Dokument dla korepetytora; zawiera rozwiązania.",
+      "kind": "ZASADY",
+      "year": 2026,
+      "tags": [
+        "matematyka",
+        "maj",
+        "ocenianie",
+        "rozwiązania"
+      ],
+      "source_url": "https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/Arkusze_egzaminacyjne/2026/Matematyka/poziom_podstawowy/MMAP-P0-100-2605-zasady.pdf",
+      "landing_url": "https://egzaminy.gov.pl/cke/materialy-egzaminacyjne/egzamin-maturalny?formula=formula-2023",
+      "sha256": "a982890cf5ea17206266e4a64b7bfdf96f46fab08c7435b022cce5b3908a65ac",
+      "size_bytes": 539880
+    }
+  ],
+  "total": 3,
+  "offset": 0,
+  "limit": 10,
+  "q": "",
+  "kind": null,
+  "year": null
+}

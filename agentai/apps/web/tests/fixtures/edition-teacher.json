@@ -1,0 +1,122 @@
+{
+  "schema_version": "edition-v1",
+  "id": "aec445c4-c123-423f-8f38-364ff6be27d3",
+  "instructions": "Rozwiąż równania w zbiorze liczb rzeczywistych. Zapisz obliczenia.",
+  "duration_minutes": 15,
+  "estimated_minutes": 15,
+  "total_points": 10,
+  "audience": "TEACHER",
+  "title": "Zażółć — szkic TEST",
+  "questions": [
+    {
+      "number": 1,
+      "statement": "Rozwiąż równanie: 3x + 3 = 33.",
+      "points": 2,
+      "answer": "x = 10",
+      "solution_steps": [
+        "Od obu stron odejmij 3.",
+        "3x = 33 − 3 = 30",
+        "Podziel obie strony przez 3.",
+        "x = (30) : (3) = 10"
+      ],
+      "scoring_rubric": [
+        {
+          "criterion": "Poprawne przekształcenie równania.",
+          "points": 1
+        },
+        {
+          "criterion": "Poprawne wyznaczenie x.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "statement": "Rozwiąż równanie: −3x − 6 = −30.",
+      "points": 2,
+      "answer": "x = 8",
+      "solution_steps": [
+        "Do obu stron dodaj 6.",
+        "−3x = −30 + 6 = −24",
+        "Podziel obie strony przez −3.",
+        "x = (−24) : (−3) = 8"
+      ],
+      "scoring_rubric": [
+        {
+          "criterion": "Poprawne przekształcenie równania.",
+          "points": 1
+        },
+        {
+          "criterion": "Poprawne wyznaczenie x.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "statement": "Rozwiąż równanie: 9x − 5 = 76.",
+      "points": 2,
+      "answer": "x = 9",
+      "solution_steps": [
+        "Do obu stron dodaj 5.",
+        "9x = 76 + 5 = 81",
+        "Podziel obie strony przez 9.",
+        "x = (81) : (9) = 9"
+      ],
+      "scoring_rubric": [
+        {
+          "criterion": "Poprawne przekształcenie równania.",
+          "points": 1
+        },
+        {
+          "criterion": "Poprawne wyznaczenie x.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "statement": "Rozwiąż równanie: −9x − 1 = 62.",
+      "points": 2,
+      "answer": "x = −7",
+      "solution_steps": [
+        "Do obu stron dodaj 1.",
+        "−9x = 62 + 1 = 63",
+        "Podziel obie strony przez −9.",
+        "x = (63) : (−9) = −7"
+      ],
+      "scoring_rubric": [
+        {
+          "criterion": "Poprawne przekształcenie równania.",
+          "points": 1
+        },
+        {
+          "criterion": "Poprawne wyznaczenie x.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "statement": "Rozwiąż równanie: −3x + 5 = 11.",
+      "points": 2,
+      "answer": "x = −2",
+      "solution_steps": [
+        "Od obu stron odejmij 5.",
+        "−3x = 11 − 5 = 6",
+        "Podziel obie strony przez −3.",
+        "x = (6) : (−3) = −2"
+      ],
+      "scoring_rubric": [
+        {
+          "criterion": "Poprawne przekształcenie równania.",
+          "points": 1
+        },
+        {
+          "criterion": "Poprawne wyznaczenie x.",
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "edition-v1",
+  "id": "aec445c4-c123-423f-8f38-364ff6be27d3",
+  "instructions": "Rozwiąż równania w zbiorze liczb rzeczywistych. Zapisz obliczenia.",
+  "duration_minutes": 15,
+  "estimated_minutes": 15,
+  "total_points": 10,
+  "audience": "STUDENT",
+  "title": "Równania liniowe — karta pracy",
+  "questions": [
+    {
+      "number": 1,
+      "statement": "Rozwiąż równanie: 3x + 3 = 33.",
+      "points": 2
+    },
+    {
+      "number": 2,
+      "statement": "Rozwiąż równanie: −3x − 6 = −30.",
+      "points": 2
+    },
+    {
+      "number": 3,
+      "statement": "Rozwiąż równanie: 9x − 5 = 76.",
+      "points": 2
+    },
+    {
+      "number": 4,
+      "statement": "Rozwiąż równanie: −9x − 1 = 62.",
+      "points": 2
+    },
+    {
+      "number": 5,
+      "statement": "Rozwiąż równanie: −3x + 5 = 11.",
+      "points": 2
+    }
+  ]
+}

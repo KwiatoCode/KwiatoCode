@@ -1,0 +1,307 @@
+{
+  "$defs": {
+    "CallView": {
+      "additionalProperties": false,
+      "properties": {
+        "counted_grosz": {
+          "title": "Counted Grosz",
+          "type": "integer"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "difficulty": {
+          "enum": [
+            "P0",
+            "P1"
+          ],
+          "title": "Difficulty",
+          "type": "string"
+        },
+        "error_code": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Error Code"
+        },
+        "input_tokens": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Input Tokens"
+        },
+        "model": {
+          "title": "Model",
+          "type": "string"
+        },
+        "output_tokens": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Output Tokens"
+        },
+        "request_id": {
+          "format": "uuid",
+          "title": "Request Id",
+          "type": "string"
+        },
+        "reserved_grosz": {
+          "title": "Reserved Grosz",
+          "type": "integer"
+        },
+        "result": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/TrialResult"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "state": {
+          "enum": [
+            "PENDING",
+            "COMPLETE",
+            "FAILED",
+            "UNKNOWN",
+            "OVERRUN"
+          ],
+          "title": "State",
+          "type": "string"
+        }
+      },
+      "required": [
+        "request_id",
+        "model",
+        "difficulty",
+        "state",
+        "created_at",
+        "reserved_grosz",
+        "counted_grosz",
+        "input_tokens",
+        "output_tokens",
+        "error_code",
+        "result"
+      ],
+      "title": "CallView",
+      "type": "object"
+    },
+    "LivePolicy": {
+      "additionalProperties": false,
+      "properties": {
+        "day_limit_grosz": {
+          "default": 0,
+          "maximum": 10000,
+          "minimum": 0,
+          "title": "Day Limit Grosz",
+          "type": "integer"
+        },
+        "enabled": {
+          "default": false,
+          "title": "Enabled",
+          "type": "boolean"
+        },
+        "input_grosz_per_million": {
+          "default": 0,
+          "maximum": 1000000,
+          "minimum": 0,
+          "title": "Input Grosz Per Million",
+          "type": "integer"
+        },
+        "max_output_tokens": {
+          "default": 512,
+          "maximum": 2048,
+          "minimum": 256,
+          "title": "Max Output Tokens",
+          "type": "integer"
+        },
+        "model": {
+          "anyOf": [
+            {
+              "maxLength": 100,
+              "pattern": "^[a-z0-9][a-z0-9._:-]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model"
+        },
+        "month_limit_grosz": {
+          "default": 0,
+          "maximum": 100000,
+          "minimum": 0,
+          "title": "Month Limit Grosz",
+          "type": "integer"
+        },
+        "operation_limit_grosz": {
+          "default": 0,
+          "maximum": 1000,
+          "minimum": 0,
+          "title": "Operation Limit Grosz",
+          "type": "integer"
+        },
+        "output_grosz_per_million": {
+          "default": 0,
+          "maximum": 1000000,
+          "minimum": 0,
+          "title": "Output Grosz Per Million",
+          "type": "integer"
+        },
+        "schema_version": {
+          "const": "ai-live-policy-v1",
+          "default": "ai-live-policy-v1",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "timeout_seconds": {
+          "default": 40,
+          "maximum": 60,
+          "minimum": 5,
+          "title": "Timeout Seconds",
+          "type": "integer"
+        }
+      },
+      "title": "LivePolicy",
+      "type": "object"
+    },
+    "TrialResult": {
+      "additionalProperties": false,
+      "properties": {
+        "calculated_answer": {
+          "title": "Calculated Answer",
+          "type": "string"
+        },
+        "checks": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Checks",
+          "type": "array"
+        },
+        "math_status": {
+          "enum": [
+            "VERIFIED",
+            "REJECTED"
+          ],
+          "title": "Math Status",
+          "type": "string"
+        },
+        "model_answer": {
+          "title": "Model Answer",
+          "type": "string"
+        },
+        "scope": {
+          "const": "COEFFICIENTS_AND_ANSWER_ONLY",
+          "default": "COEFFICIENTS_AND_ANSWER_ONLY",
+          "title": "Scope",
+          "type": "string"
+        },
+        "statement": {
+          "title": "Statement",
+          "type": "string"
+        }
+      },
+      "required": [
+        "statement",
+        "model_answer",
+        "calculated_answer",
+        "math_status",
+        "checks"
+      ],
+      "title": "TrialResult",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "calls": {
+      "items": {
+        "$ref": "#/$defs/CallView"
+      },
+      "title": "Calls",
+      "type": "array"
+    },
+    "day_counted_grosz": {
+      "title": "Day Counted Grosz",
+      "type": "integer"
+    },
+    "key_present": {
+      "title": "Key Present",
+      "type": "boolean"
+    },
+    "month_counted_grosz": {
+      "title": "Month Counted Grosz",
+      "type": "integer"
+    },
+    "policy_hash": {
+      "title": "Policy Hash",
+      "type": "string"
+    },
+    "ready_for_trial": {
+      "title": "Ready For Trial",
+      "type": "boolean"
+    },
+    "reason": {
+      "title": "Reason",
+      "type": "string"
+    },
+    "reservation_grosz": {
+      "title": "Reservation Grosz",
+      "type": "integer"
+    },
+    "schema_version": {
+      "const": "ai-live-status-v1",
+      "default": "ai-live-status-v1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "settings": {
+      "$ref": "#/$defs/LivePolicy"
+    },
+    "stage": {
+      "const": "12b",
+      "default": "12b",
+      "title": "Stage",
+      "type": "string"
+    },
+    "unresolved_grosz": {
+      "title": "Unresolved Grosz",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "settings",
+    "policy_hash",
+    "key_present",
+    "ready_for_trial",
+    "reason",
+    "reservation_grosz",
+    "day_counted_grosz",
+    "month_counted_grosz",
+    "unresolved_grosz",
+    "calls"
+  ],
+  "title": "LiveStatus",
+  "type": "object"
+}

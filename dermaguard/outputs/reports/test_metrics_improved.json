@@ -1,0 +1,41 @@
+{
+    "default_threshold_0_5": {
+        "accuracy": 0.7242302543507363,
+        "auc": 0.8541624899246755,
+        "precision": 0.2897196261682243,
+        "recall": 0.8288770053475936,
+        "f1": 0.4293628808864266,
+        "f2": 0.6040529977405534,
+        "confusion_matrix": [
+            [
+                927,
+                380
+            ],
+            [
+                32,
+                155
+            ]
+        ]
+    },
+    "optimized_threshold": {
+        "accuracy": 0.6619812583668006,
+        "auc": 0.8541624899246755,
+        "precision": 0.2523364485981308,
+        "recall": 0.8663101604278075,
+        "f1": 0.390832328106152,
+        "f2": 0.5827338098428134,
+        "confusion_matrix": [
+            [
+                827,
+                480
+            ],
+            [
+                25,
+                162
+            ]
+        ]
+    },
+    "best_threshold": 0.404573529958725,
+    "validation_f2": 0.5700712557828044,
+    "important_note": "W problemie wspomagania wykrywania czerniaka szczególnie ważny jest recall dla klasy mel, ponieważ false negative jest bardziej niebezpieczny niż false positive."
+}

@@ -1,0 +1,1179 @@
+{
+  "schema_version": "math-report-v1",
+  "validator_version": "exam-check-v1",
+  "worksheet_hash": "a915192ddfd7e47697d1b7362828e8e5db666e6193029712d3cd8e8ddd14feb6",
+  "status": "VERIFIED",
+  "approval_status": "UNAPPROVED",
+  "results": [
+    {
+      "question_id": "bc8c0453-acda-523f-9b04-ec38d52f2050",
+      "number": 1,
+      "content_hash": "029ac9866e9ce6624c5e54ed1fb96eb43ad4a1eaaff31aa94e2f3ae0a87dd342",
+      "status": "VERIFIED",
+      "computed_answer": "11;242",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "aa97b5c6-382b-5441-9155-22e195280b23",
+      "number": 2,
+      "content_hash": "897c3cd57a88cdaf9935dc8719efab77dc8cf2f939fb0b2448edb9abad4afaa7",
+      "status": "VERIFIED",
+      "computed_answer": "PF",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "e9a026fb-5621-5ad7-ab00-6ffd833258e3",
+      "number": 3,
+      "content_hash": "e25bb66c19b86869ffd930a1e187f2f15996ffe1d6f5306028e3f4ce019c3fd6",
+      "status": "VERIFIED",
+      "computed_answer": "FF",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "4091550b-09a9-52ce-a539-be4c94d37920",
+      "number": 4,
+      "content_hash": "3a6755182f8fe03307d9a3577ac2e4b2f91c5814a6a6c65b4b70b52e17dddf89",
+      "status": "VERIFIED",
+      "computed_answer": "315",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "012831db-0a6a-5c2b-b8fc-509ea39d6b9a",
+      "number": 5,
+      "content_hash": "2e933a0052bbf1fabfa2461f20f69c582c51196df9ba29ca5aca6f674dbd79cd",
+      "status": "VERIFIED",
+      "computed_answer": "D",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "e719e725-b820-50d8-91c7-88f88d8f98cb",
+      "number": 6,
+      "content_hash": "e59d20a6f0dabe953a1e8ffeb9c0fca7df9c58962f04d6f24f602685ef662bc4",
+      "status": "VERIFIED",
+      "computed_answer": "132;157",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "d32f5b48-ce54-5f40-8d03-c672961cdf16",
+      "number": 7,
+      "content_hash": "f9b1981dcde596cd05fbb69d592698a4bb5b1db8f02af2e68c728c1f33bcef80",
+      "status": "VERIFIED",
+      "computed_answer": "PF",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "dcbe6468-e708-5a45-80bb-7d08556856d0",
+      "number": 8,
+      "content_hash": "ffeea4d8d50458e773bc3b421545c4531f72abc40e8bc0a150cd85b02541a883",
+      "status": "VERIFIED",
+      "computed_answer": "A",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "ffcd9a3e-4117-5383-80c0-2fa7cb85e1a2",
+      "number": 9,
+      "content_hash": "4d121bffd6f31517dbad56845133bc5a8d2b0fd5e5ae86fe7d58336277e6ee6e",
+      "status": "VERIFIED",
+      "computed_answer": "C",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "44d51911-490c-5c3d-9c37-8ef9b4bdc667",
+      "number": 10,
+      "content_hash": "22d8c92134d680596afa9660e38887820d72e9a7f63355a7b1014e6f4e2bee34",
+      "status": "VERIFIED",
+      "computed_answer": "7;20",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "98c152bd-4e31-59c0-b4b6-fbdf4a668ba1",
+      "number": 11,
+      "content_hash": "1c8b618fca506ca2ca0c6000dc4f82f208f53e9ebb92d70e8ba0170f883383c1",
+      "status": "VERIFIED",
+      "computed_answer": "108;11",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "a312c317-2370-5220-9d0f-cc2af19f59da",
+      "number": 12,
+      "content_hash": "000ea3f4e561e0fccdff9f542eb0451914706d977d850bf04db6a00292d8fb16",
+      "status": "VERIFIED",
+      "computed_answer": "C",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "be09743c-e807-5161-98f8-7aa4ec90d778",
+      "number": 13,
+      "content_hash": "097056c4f6f239116ee17bcc88d09f768ffd6f11a039f064b58b3d3145609d28",
+      "status": "VERIFIED",
+      "computed_answer": "FF",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "ba698773-1c77-5470-a527-9cdfc60992df",
+      "number": 14,
+      "content_hash": "b9f273000a46cdcea789cfe758df26634455e7fc7104bd18366daf6e273c6a63",
+      "status": "VERIFIED",
+      "computed_answer": "40;1600",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "b9645561-afe1-55e0-b79a-02517199242e",
+      "number": 15,
+      "content_hash": "93b662a5390ae4c017b9f4583b2e1e5981e0dde3948697d5f629a7367737d497",
+      "status": "VERIFIED",
+      "computed_answer": "12;17",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "b0f4a64b-213e-5ec3-b05f-e453af872021",
+      "number": 16,
+      "content_hash": "95c020693919cb825b0bc4d491abefd8c0d76732893d5a92ead19a6e2a52ae2d",
+      "status": "VERIFIED",
+      "computed_answer": "C",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "3e31012b-c6b2-531f-9927-00428cd0412e",
+      "number": 17,
+      "content_hash": "30917803e9354f1b8c38772564ceaf2d66e1607ac54d9bec9c7f6662b9360e0e",
+      "status": "VERIFIED",
+      "computed_answer": "A",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "f0510e88-aee6-5f84-9527-84a3fbe6465b",
+      "number": 18,
+      "content_hash": "a48d6879a67999dcc7e549aea979262ec41836d4887b0bc9a6e6c262ba6da728",
+      "status": "VERIFIED",
+      "computed_answer": "16;-27",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "107058dd-9fca-51b8-ae14-5cf3313320d5",
+      "number": 19,
+      "content_hash": "a9135566c46fdcb73b81aababb6be8262d1d2a6eaab1fc148794845f8acc7af9",
+      "status": "VERIFIED",
+      "computed_answer": "C",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "4b981625-5ed1-561b-b167-306a2086158f",
+      "number": 20,
+      "content_hash": "2e088e67f1bb97f8c66fd8dafae818cf219114b73e2b66c51c495ca30a85326c",
+      "status": "VERIFIED",
+      "computed_answer": "33;56",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "c21c0c1f-24b7-5e09-b36f-7025c219d0d8",
+      "number": 21,
+      "content_hash": "71b4029e93031d1b168746ba08b78ef8234b0032a097ff1b139b09a6e3f24ae9",
+      "status": "VERIFIED",
+      "computed_answer": "-10;-9",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "d5ec1d9f-c9c0-5919-93bf-df02e6b89483",
+      "number": 22,
+      "content_hash": "e3e69566255a3d224e24d74113d76aa32673b1d84459e70c83c0bbd73e7c83b6",
+      "status": "VERIFIED",
+      "computed_answer": "3;-4",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "e62a59e0-845a-5a13-a5de-bd67dbbd240a",
+      "number": 23,
+      "content_hash": "5c53afda56602e33de64167603ed7b1ced26319d60614d7167b34e95c0fa0e7a",
+      "status": "VERIFIED",
+      "computed_answer": "FF",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "62d6b908-7e3c-5ec7-a097-1dc3e175fd39",
+      "number": 24,
+      "content_hash": "d31d43b76a6f3b2dd708190c35e087d8147298afc4799976618fdd6424a22149",
+      "status": "VERIFIED",
+      "computed_answer": "A",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "de5080b9-654d-5f51-afa9-38a2014912b3",
+      "number": 25,
+      "content_hash": "bc447b8350de8ddeef168cd2bed92553a18004d0715c7f9a9ff8fd035f383d28",
+      "status": "VERIFIED",
+      "computed_answer": "32490",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "60ff9118-74bd-5c64-a383-e916e180b127",
+      "number": 26,
+      "content_hash": "c183841ea8a2968a4da28877e8578ea82ca16a6350b00d7aa8c3c6b0bd4d2135",
+      "status": "VERIFIED",
+      "computed_answer": "D",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "7f9ddf8d-d06e-5d39-9e49-4b8f4d5c3118",
+      "number": 27,
+      "content_hash": "59af413d6314da2e8e1c4239684423820e665f4134108bd117b6f91b1cb59cb9",
+      "status": "VERIFIED",
+      "computed_answer": "B",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "07e504bd-3762-5d12-ad4c-f75a419b3ab2",
+      "number": 28,
+      "content_hash": "0929ae004fbed38dac4c04b9ad5b711f752efe059e786bc1d19cf3718294e876",
+      "status": "VERIFIED",
+      "computed_answer": "FF",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "0e1c0a10-0ff5-5e11-9a34-0f5d2dae7492",
+      "number": 29,
+      "content_hash": "b79154c4447438d0927aebfaf3adf7ec93e3ed9361572084d621c32ee6bc9bc6",
+      "status": "VERIFIED",
+      "computed_answer": "32;2048",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    },
+    {
+      "question_id": "52b50564-04fd-54d7-95c1-dd480111d4e0",
+      "number": 30,
+      "content_hash": "2767927dad60113f5cd008e460368cf220607d7437dc4d1ec38a224a234cac09",
+      "status": "VERIFIED",
+      "computed_answer": "FP",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Dane, polecenie i warianty odpowiedzi odpowiadają wersjonowanemu zadaniu autorskiemu."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina, warunki i format są określone we wzorcu zadania."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Sprawdzono zapis A–D, pary P/F albo końcowego wyniku zadania otwartego."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Poprawność wyniku sprawdzono z warunków matematycznych, niezależnie od zapisanego klucza."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Kontrola rozwiązania wzorcowego; ocena toku rozumowania ucznia należy do nauczyciela."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria są propozycją dla tego autorskiego zadania. Sam wynik nie oznacza przyznania pełnej punktacji."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2019",
+    "lib": ["DOM", "ES2020"],
+    "jsx": "react",
+    "module": "none",
+    "outFile": "dist/app.js",
+    "allowJs": false,
+    "strict": false,
+    "skipLibCheck": true,
+    "removeComments": false,
+    "noEmitOnError": true
+  },
+  "files": ["src/logic.ts", "src/storage.ts", "src/report.tsx", "src/widgets.tsx", "src/app.tsx"]
+}

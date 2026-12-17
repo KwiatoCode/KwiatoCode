@@ -1,0 +1,25 @@
+{
+  "schema_version": "ai-live-status-v1",
+  "stage": "12b",
+  "settings": {
+    "schema_version": "ai-live-policy-v1",
+    "enabled": false,
+    "model": null,
+    "input_grosz_per_million": 0,
+    "output_grosz_per_million": 0,
+    "operation_limit_grosz": 0,
+    "day_limit_grosz": 0,
+    "month_limit_grosz": 0,
+    "max_output_tokens": 512,
+    "timeout_seconds": 40
+  },
+  "policy_hash": "a41a01c3ce93e2895ab459aa5f7f30da948a67dee37e88dba35cedc8ab123da7",
+  "key_present": false,
+  "ready_for_trial": false,
+  "reason": "AI wyłączone",
+  "reservation_grosz": 1,
+  "day_counted_grosz": 0,
+  "month_counted_grosz": 0,
+  "unresolved_grosz": 0,
+  "calls": []
+}

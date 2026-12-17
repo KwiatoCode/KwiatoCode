@@ -1,0 +1,26 @@
+# Allowlist: no .env, Windows node_modules, local reports or build caches.
+**
+!package.json
+!package-lock.json
+!next.config.mjs
+!next-env.d.ts
+!tsconfig.json
+!postcss.config.mjs
+!eslint.config.mjs
+!src/
+!src/**
+!scripts/
+!scripts/*.mjs
+!tests/
+!tests/*.mjs
+!public/
+!public/**
+
+# Stage 11: explicit fixture and renderer allowlist; never copy host modules.
+!tests/fixtures/
+!tests/fixtures/*.json
+!pdf/
+!pdf/*.mjs
+!pdf/package.json
+pdf/node_modules/
+pdf/package-lock.json

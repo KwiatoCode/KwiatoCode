@@ -1,0 +1,254 @@
+{
+  "schema_version": "worksheet-v1",
+  "template_version": "linear-v1",
+  "provider": "mock",
+  "status": "REQUIRES_REVIEW",
+  "title": "Równania liniowe — karta pracy (szkic)",
+  "parameters": {
+    "topic": "LINEAR_EQUATIONS",
+    "kind": "WORKSHEET",
+    "difficulty": "P1",
+    "count": 5,
+    "duration_minutes": 15,
+    "seed": 2027
+  },
+  "total_points": 10,
+  "estimated_minutes": 15,
+  "questions": [
+    {
+      "schema_version": "question-v1",
+      "id": "60c67ff3-e84c-5d5d-9198-6657a244b580",
+      "number": 1,
+      "difficulty": "P1",
+      "skill_ids": [
+        "linear-equations.two-step"
+      ],
+      "answer_type": "SHORT",
+      "statement": "Rozwiąż równanie: 3x + 3 = 33.",
+      "answer": "x = 10",
+      "solution_steps": [
+        "Od obu stron odejmij 3.",
+        "3x = 33 − 3 = 30",
+        "Podziel obie strony przez 3.",
+        "x = (30) : (3) = 10"
+      ],
+      "points": 2,
+      "scoring_rubric": [
+        {
+          "criterion": "Poprawne przekształcenie równania.",
+          "points": 1
+        },
+        {
+          "criterion": "Poprawne wyznaczenie x.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 3,
+      "assumptions": [
+        "x ∈ ℝ"
+      ],
+      "verification_spec": {
+        "kind": "LINEAR_EQUATION",
+        "variable": "x",
+        "domain": "REAL",
+        "a": 3,
+        "b": 3,
+        "c": 33
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "linear-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v1",
+      "id": "0e7c7502-efba-5136-90f3-5679c3339c65",
+      "number": 2,
+      "difficulty": "P1",
+      "skill_ids": [
+        "linear-equations.two-step"
+      ],
+      "answer_type": "SHORT",
+      "statement": "Rozwiąż równanie: −3x − 6 = −30.",
+      "answer": "x = 8",
+      "solution_steps": [
+        "Do obu stron dodaj 6.",
+        "−3x = −30 + 6 = −24",
+        "Podziel obie strony przez −3.",
+        "x = (−24) : (−3) = 8"
+      ],
+      "points": 2,
+      "scoring_rubric": [
+        {
+          "criterion": "Poprawne przekształcenie równania.",
+          "points": 1
+        },
+        {
+          "criterion": "Poprawne wyznaczenie x.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 3,
+      "assumptions": [
+        "x ∈ ℝ"
+      ],
+      "verification_spec": {
+        "kind": "LINEAR_EQUATION",
+        "variable": "x",
+        "domain": "REAL",
+        "a": -3,
+        "b": -6,
+        "c": -30
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "linear-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v1",
+      "id": "e5f1ef97-db22-517c-aced-d7a2db48c2cb",
+      "number": 3,
+      "difficulty": "P1",
+      "skill_ids": [
+        "linear-equations.two-step"
+      ],
+      "answer_type": "SHORT",
+      "statement": "Rozwiąż równanie: 9x − 5 = 76.",
+      "answer": "x = 9",
+      "solution_steps": [
+        "Do obu stron dodaj 5.",
+        "9x = 76 + 5 = 81",
+        "Podziel obie strony przez 9.",
+        "x = (81) : (9) = 9"
+      ],
+      "points": 2,
+      "scoring_rubric": [
+        {
+          "criterion": "Poprawne przekształcenie równania.",
+          "points": 1
+        },
+        {
+          "criterion": "Poprawne wyznaczenie x.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 3,
+      "assumptions": [
+        "x ∈ ℝ"
+      ],
+      "verification_spec": {
+        "kind": "LINEAR_EQUATION",
+        "variable": "x",
+        "domain": "REAL",
+        "a": 9,
+        "b": -5,
+        "c": 76
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "linear-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v1",
+      "id": "e9202124-f312-5188-9b98-b64511e692c3",
+      "number": 4,
+      "difficulty": "P1",
+      "skill_ids": [
+        "linear-equations.two-step"
+      ],
+      "answer_type": "SHORT",
+      "statement": "Rozwiąż równanie: −9x − 1 = 62.",
+      "answer": "x = −7",
+      "solution_steps": [
+        "Do obu stron dodaj 1.",
+        "−9x = 62 + 1 = 63",
+        "Podziel obie strony przez −9.",
+        "x = (63) : (−9) = −7"
+      ],
+      "points": 2,
+      "scoring_rubric": [
+        {
+          "criterion": "Poprawne przekształcenie równania.",
+          "points": 1
+        },
+        {
+          "criterion": "Poprawne wyznaczenie x.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 3,
+      "assumptions": [
+        "x ∈ ℝ"
+      ],
+      "verification_spec": {
+        "kind": "LINEAR_EQUATION",
+        "variable": "x",
+        "domain": "REAL",
+        "a": -9,
+        "b": -1,
+        "c": 62
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "linear-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    },
+    {
+      "schema_version": "question-v1",
+      "id": "ba0558ae-2ef2-50c6-8e37-0d9c3bab747a",
+      "number": 5,
+      "difficulty": "P1",
+      "skill_ids": [
+        "linear-equations.two-step"
+      ],
+      "answer_type": "SHORT",
+      "statement": "Rozwiąż równanie: −3x + 5 = 11.",
+      "answer": "x = −2",
+      "solution_steps": [
+        "Od obu stron odejmij 5.",
+        "−3x = 11 − 5 = 6",
+        "Podziel obie strony przez −3.",
+        "x = (6) : (−3) = −2"
+      ],
+      "points": 2,
+      "scoring_rubric": [
+        {
+          "criterion": "Poprawne przekształcenie równania.",
+          "points": 1
+        },
+        {
+          "criterion": "Poprawne wyznaczenie x.",
+          "points": 1
+        }
+      ],
+      "estimated_minutes": 3,
+      "assumptions": [
+        "x ∈ ℝ"
+      ],
+      "verification_spec": {
+        "kind": "LINEAR_EQUATION",
+        "variable": "x",
+        "domain": "REAL",
+        "a": -3,
+        "b": 5,
+        "c": 11
+      },
+      "source_kind": "ORIGINAL",
+      "source_refs": [],
+      "template_version": "linear-v1",
+      "validator_status": "REQUIRES_REVIEW",
+      "validator_version": null,
+      "review_reason": "NOT_YET_VALIDATED"
+    }
+  ]
+}

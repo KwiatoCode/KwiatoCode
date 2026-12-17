@@ -1,0 +1,204 @@
+{
+  "schema_version": "math-report-v1",
+  "validator_version": "linear-check-v1",
+  "worksheet_hash": "9edd1028264454e75fb7e80b038eeeb623b1ef2f1c17aa330f6d263e57294454",
+  "status": "VERIFIED",
+  "approval_status": "UNAPPROVED",
+  "results": [
+    {
+      "question_id": "60c67ff3-e84c-5d5d-9198-6657a244b580",
+      "number": 1,
+      "content_hash": "79ea40dfb92e6951a7f85c3de40b1643d71185decfd4ef4fbf3a6511a1030cc8",
+      "status": "VERIFIED",
+      "computed_answer": "x = 10",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Odczytano równanie z treści; współczynniki są spójne."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina rzeczywista; niezerowy współczynnik daje jedno rozwiązanie."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Niezależne rozwiązanie zgadza się z odpowiedzią."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Podstawienie odpowiedzi daje dokładną równość obu stron."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Działania, znaki i wszystkie równości w krokach są poprawne."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria i suma punktów odpowiadają szablonowi (nie ocenie CKE)."
+        }
+      ]
+    },
+    {
+      "question_id": "0e7c7502-efba-5136-90f3-5679c3339c65",
+      "number": 2,
+      "content_hash": "51eeb52b7faf3302b6e9665aff4bc543aff2e14eb2c3806a2037cae4dc2bc33c",
+      "status": "VERIFIED",
+      "computed_answer": "x = 8",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Odczytano równanie z treści; współczynniki są spójne."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina rzeczywista; niezerowy współczynnik daje jedno rozwiązanie."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Niezależne rozwiązanie zgadza się z odpowiedzią."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Podstawienie odpowiedzi daje dokładną równość obu stron."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Działania, znaki i wszystkie równości w krokach są poprawne."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria i suma punktów odpowiadają szablonowi (nie ocenie CKE)."
+        }
+      ]
+    },
+    {
+      "question_id": "e5f1ef97-db22-517c-aced-d7a2db48c2cb",
+      "number": 3,
+      "content_hash": "850bac74c2b976d32dea9c408ffbc8818e9561618e1c7b6e207637e370ebbae9",
+      "status": "VERIFIED",
+      "computed_answer": "x = 9",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Odczytano równanie z treści; współczynniki są spójne."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina rzeczywista; niezerowy współczynnik daje jedno rozwiązanie."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Niezależne rozwiązanie zgadza się z odpowiedzią."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Podstawienie odpowiedzi daje dokładną równość obu stron."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Działania, znaki i wszystkie równości w krokach są poprawne."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria i suma punktów odpowiadają szablonowi (nie ocenie CKE)."
+        }
+      ]
+    },
+    {
+      "question_id": "e9202124-f312-5188-9b98-b64511e692c3",
+      "number": 4,
+      "content_hash": "938affec5a48d0ed44f182b75bdcc3f018b013316be5b046930c7b67e49956a0",
+      "status": "VERIFIED",
+      "computed_answer": "x = −7",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Odczytano równanie z treści; współczynniki są spójne."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina rzeczywista; niezerowy współczynnik daje jedno rozwiązanie."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Niezależne rozwiązanie zgadza się z odpowiedzią."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Podstawienie odpowiedzi daje dokładną równość obu stron."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Działania, znaki i wszystkie równości w krokach są poprawne."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria i suma punktów odpowiadają szablonowi (nie ocenie CKE)."
+        }
+      ]
+    },
+    {
+      "question_id": "ba0558ae-2ef2-50c6-8e37-0d9c3bab747a",
+      "number": 5,
+      "content_hash": "7bcd50af2462ec0c6f63b91e12f5cf02d5e60d48d5b1e9633ec5797c4a315ce7",
+      "status": "VERIFIED",
+      "computed_answer": "x = −2",
+      "checks": [
+        {
+          "code": "STATEMENT",
+          "status": "PASSED",
+          "detail": "Odczytano równanie z treści; współczynniki są spójne."
+        },
+        {
+          "code": "DOMAIN",
+          "status": "PASSED",
+          "detail": "Dziedzina rzeczywista; niezerowy współczynnik daje jedno rozwiązanie."
+        },
+        {
+          "code": "ANSWER",
+          "status": "PASSED",
+          "detail": "Niezależne rozwiązanie zgadza się z odpowiedzią."
+        },
+        {
+          "code": "SUBSTITUTION",
+          "status": "PASSED",
+          "detail": "Podstawienie odpowiedzi daje dokładną równość obu stron."
+        },
+        {
+          "code": "STEPS",
+          "status": "PASSED",
+          "detail": "Działania, znaki i wszystkie równości w krokach są poprawne."
+        },
+        {
+          "code": "RUBRIC",
+          "status": "PASSED",
+          "detail": "Kryteria i suma punktów odpowiadają szablonowi (nie ocenie CKE)."
+        }
+      ]
+    }
+  ]
+}

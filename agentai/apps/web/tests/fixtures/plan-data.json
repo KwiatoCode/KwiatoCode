@@ -1,0 +1,108 @@
+{
+  "id": "b497d8e4-34d6-4b85-98d4-785b5f5bc0de",
+  "student_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+  "created_at": "2026-09-17T00:00:00Z",
+  "content": {
+    "schema_version": "study-plan-v1",
+    "algorithm_version": "linear-review-v1",
+    "parameters": {
+      "start_date": "2026-10-24",
+      "weeks": 2,
+      "minutes_per_week": 61
+    },
+    "student_pseudonym": "TEST-E13A Żółw",
+    "basis": {
+      "captured_at": "2026-09-17T13:00:00Z",
+      "assessment_ids": [
+        "cccccccc-cccc-4ccc-8ccc-cccccccccccc"
+      ],
+      "has_older_records": false,
+      "oldest_at": "2026-09-17T12:00:00Z",
+      "newest_at": "2026-09-17T12:00:00Z",
+      "profile_minutes_per_week": 120,
+      "skills": [
+        {
+          "skill_id": "linear-equations.one-step",
+          "total": 0,
+          "correct": 0,
+          "incorrect": 0,
+          "unanswered": 0,
+          "unrecognized": 0,
+          "independent_correct": 0,
+          "independent": 0,
+          "hinted": 0,
+          "guided": 0,
+          "assistance_unknown": 0,
+          "timed": 0,
+          "seconds_total": null
+        },
+        {
+          "skill_id": "linear-equations.two-step",
+          "total": 5,
+          "correct": 2,
+          "incorrect": 1,
+          "unanswered": 1,
+          "unrecognized": 1,
+          "independent_correct": 1,
+          "independent": 1,
+          "hinted": 0,
+          "guided": 0,
+          "assistance_unknown": 4,
+          "timed": 1,
+          "seconds_total": 90
+        }
+      ]
+    },
+    "end_date": "2026-11-06",
+    "sessions": [
+      {
+        "number": 1,
+        "week": 1,
+        "date": "2026-10-24",
+        "minutes": 21,
+        "skill_id": "linear-equations.two-step",
+        "activity": "PRACTICE"
+      },
+      {
+        "number": 2,
+        "week": 1,
+        "date": "2026-10-26",
+        "minutes": 20,
+        "skill_id": "linear-equations.one-step",
+        "activity": "CHECK"
+      },
+      {
+        "number": 3,
+        "week": 1,
+        "date": "2026-10-29",
+        "minutes": 20,
+        "skill_id": "linear-equations.two-step",
+        "activity": "PRACTICE"
+      },
+      {
+        "number": 4,
+        "week": 2,
+        "date": "2026-10-31",
+        "minutes": 21,
+        "skill_id": "linear-equations.one-step",
+        "activity": "CHECK"
+      },
+      {
+        "number": 5,
+        "week": 2,
+        "date": "2026-11-02",
+        "minutes": 20,
+        "skill_id": "linear-equations.two-step",
+        "activity": "PRACTICE"
+      },
+      {
+        "number": 6,
+        "week": 2,
+        "date": "2026-11-05",
+        "minutes": 20,
+        "skill_id": "linear-equations.one-step",
+        "activity": "CHECK"
+      }
+    ]
+  }
+}
